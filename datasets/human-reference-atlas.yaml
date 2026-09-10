@@ -1,0 +1,55 @@
+Name: Human Reference Atlas
+Description: |
+  The Human Reference Atlas (HRA) is a multiscale, multimodal, three-dimensional atlas of the anatomical
+  structures and cells in the healthy human body. The HRA provides standard terminologies and data
+  structures for describing specimens, biological structures, and spatial positions linked to existing
+  ontologies. The Human Resource Atlas (HRA) Knowledge Graph (KG) integrates the HRA and related resources
+  into a unified, semantically-rich data graph designed for querying, visualization, and analysis.
+Contact: infoccf@iu.edu
+Documentation: https://docs.humanatlas.io/
+ManagedBy: '[Cyberinfrastructure for Network Science Center (CNS)](https://cns.iu.edu/)'
+UpdateFrequency: Biannually in December and June
+Tags:
+  - biology
+  - bioinformatics
+  - cell biology
+  - life sciences
+  - ontology
+  - SPARQL
+License: '[CC BY](https://creativecommons.org/licenses/by/4.0)'
+Resources:
+  - Description: Project data files in a public bucket
+    ## TODO: finalize bucket name
+    ARN: arn:aws:s3:::human-reference-atlas
+    Region: us-east-1
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: Accessing Human Reference Atlas data
+      ## TODO: S3 bucket specific notebook(s)
+      URL: https://github.com/x-atlas-consortia/hra-notebooks/blob/main/notebooks/hra-asctb-tables.ipynb
+      NotebookURL: https://github.com/x-atlas-consortia/hra-notebooks/blob/main/notebooks/hra-asctb-tables.ipynb
+      AuthorName: Cyberinfrastructure for Network Science Center (CNS)
+      AuthorURL: cns.iu.edu
+  Tools & Applications:
+    - Title: Human Reference Atlas Knowledge Graph Explorer
+      URL: https://lod.humanatlas.io
+      AuthorName: Cyberinfrastructure for Network Science Center (CNS)
+      AuthorURL: cns.iu.edu
+    - Title: Human Reference Atlas Exploration User Interface
+      URL: https://apps.humanatlas.io/eui/
+      AuthorName: Cyberinfrastructure for Network Science Center (CNS)
+      AuthorURL: cns.iu.edu
+    - Title: Human Reference Atlas Exploration API
+      URL: https://apps.humanatlas.io/api/
+      AuthorName: Cyberinfrastructure for Network Science Center (CNS)
+      AuthorURL: cns.iu.edu
+  Publications:
+    - Title: 'Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas Construction and Usage'
+      URL: https://doi.org/10.1038/s41592-024-02563-5
+      AuthorName: Katy Börner, Philip Blood, Jonathan C. Silverstein, Matthew Ruffalo, Sarah A Teichmann, Gloria Pryhuber, Ravi Misra, Jeffrey Purkerson, Jean Fan, John W. Hickey, Gesmira Molla, Chuan Xu, Yun Zhang, Griffin Weber, Yashvardhan Jain, Danial Qaurooni, Yongxin Kong, HRA Team, Andreas Bueckle, and Bruce W. Herr II
+      AuthorURL: cns.iu.edu
+    - Title: Construction, Deployment, and Usage of the Human Reference Atlas Knowledge Graph
+      URL: https://doi.org/10.1038/s41597-025-05183-6
+      AuthorName: Andreas Bueckle, Bruce W. Herr II, Josef Hardi, Ellen M Quardokus, Mark A. Musen, and Katy Börner
+      AuthorURL: cns.iu.edu
