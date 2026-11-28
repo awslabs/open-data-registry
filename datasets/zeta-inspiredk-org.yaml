@@ -1,0 +1,56 @@
+Name: "Project Zeta: NISAR Radar Change Maps (L-band and S-band)"
+Description: |
+  Tested maps of land and ice change made from NISAR, the NASA-ISRO synthetic aperture radar satellite, which sees nearly
+  all of Earth's land and ice every 12 days through cloud and darkness. The dataset holds change maps for twelve kinds of
+  change (wildfire burn scars, floods and wetlands, earthquake and volcanic ground motion, subsidence, forest clearing,
+  forest biomass, glacier flow, sea ice, crop types, soil moisture, and built-up land) at published sites on seven
+  continents, and statewide products for Texas and Tennessee that combine NISAR with other public data. Every published
+  layer passed a rule written before scoring, against an independent reference, and the checks that did not pass are
+  listed with the ones that did. Web layers are PMTiles and analysis layers are Cloud-Optimized GeoTIFFs, with CSV,
+  GeoJSON, and JSON summaries and a catalog of every site and layer.
+Documentation: https://zeta.inspiredk.org/docs/DATA_GUIDE.md
+Contact: IK@InspiredK.org
+ManagedBy: "[InspiredK.org](https://www.inspiredk.org)"
+UpdateFrequency: New sites and State products are added as they pass their checks. Planned, every 12 days with each NISAR cycle.
+Tags:
+  - aws-pds
+  - earth observation
+  - geospatial
+  - satellite imagery
+  - synthetic aperture radar
+  - agriculture
+  - disaster response
+  - land cover
+  - floods
+  - ice
+  - soil moisture
+  - earthquakes
+  - cog
+License: |
+  Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+  NISAR data are courtesy of NASA/JPL-Caltech and ISRO.
+Citation: Project Zeta, InspiredK.org. NISAR data courtesy of NASA/JPL-Caltech and ISRO.
+RegistryEntryAdded: "2026-11-28"
+RegistryEntryLastModified: "2026-11-28"
+Resources:
+  - Description: >-
+      Change maps as PMTiles and Cloud-Optimized GeoTIFFs with CSV, GeoJSON, and JSON summaries. data/sites/ holds the
+      published sites; data/states/ holds the Texas and Tennessee products; metadata/ holds the catalog of every site,
+      layer, and object; docs/ holds the data guide.
+    ARN: arn:aws:s3:::zeta-inspiredk-org
+    Region: us-west-2
+    Type: S3 Bucket
+    Explore:
+      - "[Project Zeta website](https://zeta.inspiredk.org)"
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Project Zeta: NISAR Radar Change Maps (L-band and S-band)"
+      URL: https://github.com/InspiredK-organization/Zeta/blob/main/zeta-inspiredk-org/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/InspiredK-organization/Zeta/blob/main/zeta-inspiredk-org/get-to-know-a-dataset.ipynb
+      AuthorName: InspiredK.org
+      AuthorURL: https://www.inspiredk.org
+  Tools & Applications:
+    - Title: Project Zeta website
+      URL: https://zeta.inspiredk.org
+      AuthorName: InspiredK.org
+      AuthorURL: https://www.inspiredk.org
