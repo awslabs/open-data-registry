@@ -16,7 +16,6 @@ Tags:
   - geospatial
   - parquet
   - machine learning
-  - life sciences
 License: "Each record carries its own SPDX licence: CC BY 4.0 for contributed WDX detections and derived aggregates; iNaturalist and GBIF records keep their source licences. CC0 and CC BY records are in the main prefixes; CC BY-NC records are kept separately under the noncommercial/ prefix. See the [licensing section](https://github.com/arunrajiah/open-data-examples/blob/main/wildnetwork-wdx/README.md#licensing-and-sources)."
 Citation: "Please also cite the WDX format: Rajiah, A. Wildlife Detection Exchange (WDX), doi:10.5281/zenodo.22200864, and credit the underlying observers and sources as their licences require."
 Resources:
@@ -28,6 +27,10 @@ Resources:
     ARN: arn:aws:s3:::wildnetwork-open-data/noncommercial/
     Region: us-east-1
     Type: S3 Bucket
+  - Description: Notifications for new Wildlife Network open wildlife detections data
+    ARN: arn:aws:sns:us-east-1:503567824258:wildnetwork-open-data-object_created
+    Region: us-east-1
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: Wildlife Network Open Wildlife Detections (WDX)"
