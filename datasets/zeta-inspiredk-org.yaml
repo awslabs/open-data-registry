@@ -31,8 +31,6 @@ License: |
   Required attribution: Project Zeta: Adel Sisy (https://www.InspiredK.org).
   NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC. NISAR S-band data courtesy ISRO/NRSC via Bhoonidhi.
 Citation: "Project Zeta: Adel Sisy (https://www.InspiredK.org), CC BY 4.0. NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC; NISAR S-band data courtesy ISRO/NRSC via Bhoonidhi."
-RegistryEntryAdded: "2026-11-28"
-RegistryEntryLastModified: "2026-11-28"
 Resources:
   - Description: >-
       Change maps as PMTiles and Cloud-Optimized GeoTIFFs with CSV, GeoJSON, and JSON summaries. data/sites/ holds the
@@ -43,6 +41,10 @@ Resources:
     Type: S3 Bucket
     Explore:
       - "[Project Zeta website](https://zeta.inspiredk.org)"
+  - Description: Notifications when new objects are added to the bucket; subscribe with SQS or Lambda.
+    ARN: arn:aws:sns:us-west-2:499619347927:zeta-inspiredk-org-object_created
+    Region: us-west-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: Project Zeta: NISAR Radar Change Maps (L-band and S-band)"
