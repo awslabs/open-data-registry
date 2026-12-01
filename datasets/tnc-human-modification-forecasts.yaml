@@ -91,6 +91,10 @@ Resources:
     Type: S3 Bucket
     Explore:
       - '[Browse Bucket](https://tnc-human-modification.s3.amazonaws.com/index.html)'
+  - Description: Notifications for new Human Modification forecast data
+    ARN: arn:aws:sns:us-west-2:538471156937:tnc-human-modification-object_created
+    Region: us-west-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: Probabilistic Forecasts of Global Human Modification, 2025-2040"
