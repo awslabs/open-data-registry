@@ -34,7 +34,7 @@ Description: |
   import xarray as xr
 
   storage = icechunk.s3_storage(
-      bucket="tnc-human-modification",
+      bucket="tnc-human-modification-forecasts",
       prefix="hm_probability_forecast",
       region="us-west-2",
       anonymous=True,
@@ -83,14 +83,14 @@ Citation: >
   https://doi.org/10.1038/s41597-025-04892-2
 Resources:
   - Description: >-
-      Icechunk repository (Zarr v3) at s3://tnc-human-modification/hm_probability_forecast
+      Icechunk repository (Zarr v3) at s3://tnc-human-modification-forecasts/hm_probability_forecast
       containing the HM forecast quantile functions for 2025-2040 (group hm_prob_forecast) and
       the observed HM record for 1990-2020 (group hm_observed), uint16-encoded, EPSG:4326, 0.009 degrees.
-    ARN: arn:aws:s3:::tnc-human-modification
+    ARN: arn:aws:s3:::tnc-human-modification-forecasts
     Region: us-west-2
     Type: S3 Bucket
   - Description: Notifications for new Human Modification forecast data
-    ARN: arn:aws:sns:us-west-2:538471156937:tnc-human-modification-object_created
+    ARN: arn:aws:sns:us-west-2:104755748137:tnc-human-modification-forecasts-object_created
     Region: us-west-2
     Type: SNS Topic
 DataAtWork:
