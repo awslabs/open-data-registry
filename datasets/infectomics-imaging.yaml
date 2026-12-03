@@ -7,16 +7,16 @@ Description: |
   cellular responses. Together they let researchers model how perturbations
   rewire cellular organization.
 
-  The release holds 60 imaging acquisitions, recorded between 2024-08-14 and
+  The release holds 58 imaging acquisitions, recorded between 2024-08-14 and
   2026-09-25. Each is an OME-Zarr store (OME-NGFF 0.5 on Zarr v3) laid out as a
   high-content screening plate, one 5D (T, C, Z, Y, X) array per field of view:
-  7,815 fields of view and about 298 TB in all. Every acquisition also has a
-  maximum-intensity-projection companion store (suffix "_mip", 4.3 TB in all)
+  7,695 fields of view and about 267 TB in all. Every acquisition also has a
+  maximum-intensity-projection companion store (suffix "_mip", 3.9 TB in all)
   for fast browsing and for 2D analysis.
 
   Two microscopes contribute. The Mantis correlative label-free and light-sheet
-  fluorescence microscope (v1 and v2; 31 acquisitions, 1,383 fields of view,
-  251 TB) follows single cells every 30 minutes through infection. An Andor
+  fluorescence microscope (v1 and v2; 29 acquisitions, 1,263 fields of view,
+  220 TB) follows single cells every 30 minutes through infection. An Andor
   Dragonfly spinning-disk confocal with brightfield (29 acquisitions, 6,432
   fields of view, 47 TB) screens the whole cell-line panel every 6 hours.
 
@@ -30,12 +30,12 @@ Description: |
   well carrying one GFP-tagged organelle or cell-state marker, imaged under
   Dengue virus, Zika virus and herpes simplex virus 1 infection, and under the
   antiviral MK-0608, bafilomycin A1, oligomycin A and DMSO vehicle. Counted by
-  field of view: 1,642 Zika, 1,577 Dengue, 896 herpes simplex 1, 2,316
+  field of view: 1,546 Zika, 1,577 Dengue, 896 herpes simplex 1, 2,292
   uninfected, 523 vehicle, 396 MK-0608, 36 bafilomycin A1, 36 oligomycin A,
   and 868 in the fixation and quality-control references, which carry no
   perturbation record. 475 fields received a drug and a virus together and so
-  are counted under both, which is why these counts sum to 8,290 rather than to
-  the 7,815 fields of view. The "organelle_box_v2" store is the cell-line
+  are counted under both, which is why these counts sum to 8,170 rather than to
+  the 7,695 fields of view. The "organelle_box_v2" store is the cell-line
   reference: 23 GFP-tagged lines imaged live and after methanol and
   paraformaldehyde fixation, 773 fields of view.
 
@@ -80,10 +80,10 @@ Tags:
 License: "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
 Resources:
   - Description: |
-      Infectomics Imaging v1, under the v1/ prefix: 60 OME-Zarr acquisitions
+      Infectomics Imaging v1, under the v1/ prefix: 58 OME-Zarr acquisitions
       (OME-NGFF 0.5 on Zarr v3) of A549 cells through viral infection and drug
-      treatment, 7,815 fields of view, about 298 TB; a
-      maximum-intensity-projection companion store for each acquisition, 4.3 TB;
+      treatment, 7,695 fields of view, about 267 TB; a
+      maximum-intensity-projection companion store for each acquisition, 3.9 TB;
       per-field curation metadata in each store's tables/obs/obs.parquet; and
       DynaCLR single-cell embeddings for 43 acquisitions as 85 Parquet tables
       under v1/embeddings/E0_DynaCLR_embedding/, about 21.5 GB; the DynaCLR
@@ -107,7 +107,7 @@ DataAtWork:
       AuthorName: Computational Imaging Group at Biohub
       AuthorURL: https://www.biohub.org/comp-imaging
     - Title: Organelle Box - the engineered A549 cell lines imaged in this release
-      URL: https://biohub.github.io/infectomics-atlas/organellebox/
+      URL: https://organellebox.org/
       AuthorName: Computational Imaging Group at Biohub
       AuthorURL: https://www.biohub.org/comp-imaging
     - Title: VisCy - training, prediction and evaluation pipelines for DynaCell
