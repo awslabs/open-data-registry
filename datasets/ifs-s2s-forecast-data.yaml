@@ -33,6 +33,10 @@ Resources:
     ARN: arn:aws:s3:::planette-ifs-46-day
     Region: us-east-2
     Type: S3 Bucket
+  - Description: Notifications for new IFS S2S forecast data
+    ARN: arn:aws:sns:us-east-2:513826296818:planette-ifs-46-day-object_created
+    Region: us-east-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: Get To Know A Dataset IFS
