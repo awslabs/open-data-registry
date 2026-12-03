@@ -1,12 +1,16 @@
-Name: Planette ECMWF IFS S2S Reforecast Data
+Name: Planette ECMWF IFS S2S Forecast and Reforecast Data
 Description: |
-  Global IFS-CY49R1 S2S reforecasts: 10-member ensemble, 46-day lead, 1.5° atmosphere/surface and 1° ocean, 2006–2025.
+  Global ECMWF IFS sub-seasonal to seasonal (S2S) ensemble forecasts and reforecasts, 46-day lead, daily, published as analysis-ready, cloud-optimized Icechunk/Zarr data cubes.
 
-  This dataset is derived from the ECMWF Data Store (S2S on-the-fly reforecasts) and published by Planette as a single cloud-native Icechunk/Zarr data cube at s3://planette-ifs-46-day/reforecasts for efficient analysis with xarray.
+  Forecasts (s3://planette-ifs-46-day/forecasts): IFS CY50R1, 100-member ensemble, 00 UTC initializations from August 2026, 1.5° surface and pressure-level variables, appended monthly. 1° ocean variables will be added.
+
+  Reforecasts (s3://planette-ifs-46-day/reforecasts): IFS CY49R1, 10-member ensemble, 3,592 initialization times from January 2006 to June 2025, 1.5° atmosphere/surface and 1° ocean.
+
+  Both cubes are derived from the ECMWF Data Store (S2S forecasts and on-the-fly reforecasts), can be read anonymously, and are designed for efficient analysis with xarray.
 Documentation: https://github.com/PlanetteAI/planette_ifs_archive/blob/main/README.md
 Contact: kyle.rasch@planette.ai
 ManagedBy: Planette.ai
-UpdateFrequency: Monthly
+UpdateFrequency: Forecasts are appended monthly; reforecasts are static.
 Collabs:
   ASDI:
     Tags:
@@ -21,10 +25,11 @@ Tags:
 License: |
   This data is published under a Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
 Citation: |
-  European Centre for Medium-Range Weather Forecasts (2026): S2S global sub-seasonal to seasonal ensemble real-time forecasts from multiple NWP centres since 2015. ECMWF Data Store.
+  European Centre for Medium-Range Weather Forecasts (2026): S2S global sub-seasonal to seasonal ensemble real-time forecasts and reforecasts. ECMWF Data Store.
+  https://ecds.ecmwf.int/datasets/s2s-forecasts?tab=overview
   https://ecds.ecmwf.int/datasets/s2s-reforecasts?tab=overview
 Resources:
-  - Description: ECMWF IFS Hindcasts (Zarr format)
+  - Description: ECMWF IFS S2S forecasts (prefix forecasts/) and reforecasts (prefix reforecasts/), Icechunk/Zarr format
     ARN: arn:aws:s3:::planette-ifs-46-day
     Region: us-east-2
     Type: S3 Bucket
@@ -52,6 +57,9 @@ DataAtWork:
     - Title: "The Sub-seasonal to Seasonal (S2S) Prediction Project Database."
       URL: https://doi.org/10.1175/BAMS-D-16-0017.1
       AuthorName: Vitart et al. 
+    - Title: "ECMWF S2S Forecasts Documentation"
+      URL: https://ecds.ecmwf.int/datasets/s2s-forecasts?tab=documentation
+      AuthorName: European Centre for Medium-Range Weather Forecasts
     - Title: "ECMWF S2S Reforecasts Documentation"
       URL: https://ecds.ecmwf.int/datasets/s2s-reforecasts?tab=documentation
       AuthorName: European Centre for Medium-Range Weather Forecasts
