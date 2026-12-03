@@ -1,0 +1,80 @@
+Name: SingleM reference databases (metapackages)
+Description: |
+  SingleM is a bioinformatics tool for profiling the microbial community in shotgun metagenomes, answering the
+  fundamental question "what microbes are present in a sample?". This dataset contains SingleM "metapackages":
+  the reference databases SingleM uses, which hold information about microbial genomes across the bacterial and
+  archaeal tree of life. Each metapackage is built from a release of the
+  [Genome Taxonomy Database (GTDB)](https://gtdb.ecogenomic.org/) and contains marker gene HMMs, reference marker
+  sequences with their GTDB taxonomy, search indices and genome length data used to estimate relative abundance.
+  Newer metapackages also include k-mer hashes of all GTDB genomes, computed with
+  [weebill](https://github.com/wwood/weebill), which allow fast, accurate species-level abundance estimation.
+  Each metapackage version is a single tar.zst or tar.gz archive, and every version is also archived on
+  [Zenodo](https://doi.org/10.5281/zenodo.5739611) with an MD5 checksum. SingleM downloads metapackages
+  automatically on installation via [zenodo_backpack](https://github.com/centre-for-microbiome-research/zenodo_backpack),
+  which fetches from S3 by default and falls back to Zenodo.
+Documentation: https://wwood.github.io/singlem/
+Contact: b.woodcroft@qut.edu.au
+ManagedBy: "[Centre for Microbiome Research, Queensland University of Technology (QUT)](https://www.qut.edu.au)"
+UpdateFrequency: A new metapackage is released approximately yearly, following each new GTDB release. Several metapackage versions are maintained.
+Tags:
+  - aws-pds
+  - bioinformatics
+  - biology
+  - life sciences
+  - metagenomics
+  - microbiome
+  - microbial genomics
+  - bacteria
+  - environmental
+  - genomic
+  - reference index
+License: "[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)"
+Citation: "Ben J. Woodcroft, Samuel T. N. Aroney, Rossen Zhao, Mitchell Cunningham, Joshua A. M. Mitchell, Rizky Nurdiansyah, Linda Blackall & Gene W. Tyson. Comprehensive taxonomic identification of microbial species in metagenomic data using SingleM and Sandpiper. Nat Biotechnol (2025). https://doi.org/10.1038/s41587-025-02738-1"
+Resources:
+  - Description: SingleM metapackages, one versioned archive per GTDB release, under the data/metapackages/ prefix
+    ARN: arn:aws:s3:::singlem
+    Region: us-east-1
+    Type: S3 Bucket
+    Explore:
+    - '[Browse Bucket](https://singlem.s3.amazonaws.com/index.html)'
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: SingleM reference databases (metapackages)"
+      URL: https://github.com/wwood/open-data-examples/blob/main/singlem/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/wwood/open-data-examples/blob/main/singlem/get-to-know-a-dataset.ipynb
+      Services:
+        - Amazon S3
+        - Amazon EC2
+      AuthorName: Ben J. Woodcroft
+      AuthorURL: https://github.com/wwood
+  Tools & Applications:
+    - Title: SingleM
+      URL: https://github.com/wwood/singlem
+      AuthorName: Ben J. Woodcroft and contributors
+      AuthorURL: https://github.com/wwood
+    - Title: Sandpiper - a searchable database of SingleM community profiles of public metagenomes
+      URL: https://sandpiper.qut.edu.au
+      AuthorName: Centre for Microbiome Research, Queensland University of Technology
+      AuthorURL: https://research.qut.edu.au/cmr/
+    - Title: Bin Chicken - targeted coassembly for genome-resolved metagenomics
+      URL: https://github.com/AroneyS/binchicken
+      AuthorName: Samuel T. N. Aroney and Ben J. Woodcroft
+      AuthorURL: https://github.com/AroneyS
+    - Title: Kingfisher - download public sequence data, including from the NCBI SRA on AWS
+      URL: https://github.com/wwood/kingfisher-download
+      AuthorName: Ben J. Woodcroft
+      AuthorURL: https://github.com/wwood
+    - Title: zenodo_backpack - download reference databases for bioinformatics tools
+      URL: https://github.com/centre-for-microbiome-research/zenodo_backpack
+      AuthorName: Centre for Microbiome Research, Queensland University of Technology
+      AuthorURL: https://github.com/centre-for-microbiome-research
+  Publications:
+    - Title: "Comprehensive taxonomic identification of microbial species in metagenomic data using SingleM and Sandpiper"
+      URL: https://doi.org/10.1038/s41587-025-02738-1
+      AuthorName: Ben J. Woodcroft, Samuel T. N. Aroney, Rossen Zhao, Mitchell Cunningham, Joshua A. M. Mitchell, Rizky Nurdiansyah, Linda Blackall & Gene W. Tyson
+    - Title: "Large-scale estimation of bacterial and archaeal DNA prevalence in metagenomes reveals biome-specific patterns"
+      URL: https://doi.org/10.1128/msystems.01062-25
+      AuthorName: Raphael Eisenhofer, Antton Alberdi & Ben J. Woodcroft
+    - Title: "Bin Chicken: targeted metagenomic coassembly for the efficient recovery of novel genomes"
+      URL: https://doi.org/10.1038/s41592-025-02901-1
+      AuthorName: Samuel T. N. Aroney, Rhys J. Newell, Gene W. Tyson & Ben J. Woodcroft
