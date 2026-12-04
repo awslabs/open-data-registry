@@ -1,0 +1,52 @@
+Name: Wildlife Network Open Wildlife Detections (Wildlife Detection Exchange, WDX)
+Description: |
+  Wildlife Network is a free, open live map of wildlife detections from community acoustic stations (BirdNET-Pi, BirdNET-Go, the open-hardware Wildlife Network Base), AI-classified camera traps and citizen science (iNaturalist, GBIF, OBIS), covering more than 23,000 sensors and about 52,000 species worldwide. Every record is a Wildlife Detection Exchange (WDX) event that keeps the species, time and place together with the AI model and version that made the identification, its confidence score, the station's listening effort and a human review status, so users can judge how far to trust each detection. This dataset provides weekly snapshots of openly licensed detection events (with non-commercial records kept in a separate prefix) as GeoParquet, together with daily and weekly counts per species and 5-degree grid cell for studying presence, migration timing and range shifts. Locations of sensitive taxa (for example sea turtles, pangolins, rhinos and big cats) are generalised to whole degrees and never linked to a station.
+Documentation: https://github.com/arunrajiah/open-data-examples/blob/main/wildlife-network-wdx/README.md
+Contact: arunrajiah@gmail.com or https://github.com/wlnw-org/wildnetwork/issues
+ManagedBy: "[Wildlife Network](https://wlnw.org)"
+UpdateFrequency: Weekly snapshots (Mondays, UTC), with a full re-export when the WDX schema version changes
+Tags:
+  - aws-pds
+  - biodiversity
+  - conservation
+  - wildlife
+  - acoustics
+  - environmental
+  - climate
+  - geospatial
+  - parquet
+  - machine learning
+  - life sciences
+License: "Each record carries its own SPDX licence: CC BY 4.0 for contributed WDX detections and derived aggregates; iNaturalist and GBIF records keep their source licences. CC0 and CC BY records are in the main prefixes; CC BY-NC records are kept separately under the noncommercial/ prefix. See the [licensing section](https://github.com/arunrajiah/open-data-examples/blob/main/wildlife-network-wdx/README.md#licensing-and-sources)."
+Citation: "Please also cite the WDX format: Rajiah, A. Wildlife Detection Exchange (WDX), doi:10.5281/zenodo.22200864, and credit the underlying observers and sources as their licences require."
+Resources:
+  - Description: Wildlife Network WDX detection events, CC0 and CC BY only (GeoParquet, partitioned by date) and daily and weekly species aggregates per 5-degree grid cell (Parquet), with the WDX JSON Schema and a manifest
+    ARN: arn:aws:s3:::wildlife-network-open-data
+    Region: us-east-1
+    Type: S3 Bucket
+  - Description: Detection events whose observers chose a non-commercial licence (CC BY-NC 4.0), kept separate from the openly licensed data, with the same layout and columns
+    ARN: arn:aws:s3:::wildlife-network-open-data/noncommercial/
+    Region: us-east-1
+    Type: S3 Bucket
+  - Description: Notifications for new Wildlife Network open wildlife detections data
+    ARN: arn:aws:sns:us-east-1:503567824258:wildlife-network-open-data-object_created
+    Region: us-east-1
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Wildlife Network Open Wildlife Detections (WDX)"
+      URL: https://github.com/arunrajiah/open-data-examples/blob/main/wildlife-network-wdx/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/arunrajiah/open-data-examples/blob/main/wildlife-network-wdx/get-to-know-a-dataset.ipynb
+      AuthorName: Arun Rajiah
+      AuthorURL: https://github.com/arunrajiah
+  Tools & Applications:
+    - Title: Wildlife Network live map and public API
+      URL: https://wlnw.org
+      AuthorName: Arun Rajiah
+      AuthorURL: https://github.com/arunrajiah
+    - Title: Wildlife Detection Exchange (WDX) format and JSON Schema
+      URL: https://github.com/arunrajiah/wildlife-detection-exchange
+      AuthorName: Arun Rajiah
+      AuthorURL: https://github.com/arunrajiah
+ADXCategories:
+  - Environmental Data
