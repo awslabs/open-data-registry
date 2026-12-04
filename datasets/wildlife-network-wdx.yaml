@@ -21,15 +21,15 @@ License: "Each record carries its own SPDX licence: CC BY 4.0 for contributed WD
 Citation: "Please also cite the WDX format: Rajiah, A. Wildlife Detection Exchange (WDX), doi:10.5281/zenodo.22200864, and credit the underlying observers and sources as their licences require."
 Resources:
   - Description: Wildlife Network WDX detection events, CC0 and CC BY only (GeoParquet, partitioned by date) and daily and weekly species aggregates per 5-degree grid cell (Parquet), with the WDX JSON Schema and a manifest
-    ARN: arn:aws:s3:::wildnetwork-open-data
+    ARN: arn:aws:s3:::wildlife-network-open-data
     Region: us-east-1
     Type: S3 Bucket
   - Description: Detection events whose observers chose a non-commercial licence (CC BY-NC 4.0), kept separate from the openly licensed data, with the same layout and columns
-    ARN: arn:aws:s3:::wildnetwork-open-data/noncommercial/
+    ARN: arn:aws:s3:::wildlife-network-open-data/noncommercial/
     Region: us-east-1
     Type: S3 Bucket
   - Description: Notifications for new Wildlife Network open wildlife detections data
-    ARN: arn:aws:sns:us-east-1:503567824258:wildnetwork-open-data-object_created
+    ARN: arn:aws:sns:us-east-1:503567824258:wildlife-network-open-data-object_created
     Region: us-east-1
     Type: SNS Topic
 DataAtWork:
