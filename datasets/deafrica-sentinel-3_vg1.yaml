@@ -1,0 +1,72 @@
+Name: Digital Earth Africa Sentinel-3 Synergy Level-2 Vegetation
+Description: |
+  The Sentinel-3 SYN Level-2 VG1 product is a 1 km VEGETATION-like daily synthesis product generated from the Sentinel-3 Synergy processing chain. It combines observations from the Ocean and Land Colour Instrument (OLCI) and the Sea and Land Surface Temperature Radiometer (SLSTR) onboard Sentinel-3A and Sentinel-3B to provide harmonised land surface observations for vegetation monitoring. The product provides Top-of-Canopy (TOC) surface reflectance and NDVI on a regular latitude–longitude grid with an approximate 1 km spatial resolution at the equator. The SY_2_VG1 product is designed as a SPOT/VEGETATION continuity product supporting long-term monitoring of vegetation dynamics across large areas. It provides daily synthesis observations using the best available pixel selection approach, based on the maximum NDVI compositing method, to improve consistency in vegetation monitoring applications. The product includes four main surface reflectance channels: blue (B0), red (B2), near-infrared (B3), and mid-infrared/SWIR (MIR). NDVI is also provided and is derived from the B3 near-infrared and B2 red channels. In addition to reflectance and NDVI, SY_2_VG1 includes supporting atmospheric and geometric information such as aerosol optical thickness, total column ozone, total column water vapour and sun-viewing geometry. These variables are useful for interpreting atmospheric effects, filtering poor-quality observations and improving the reliability of vegetation time-series analysis.
+
+Documentation: https://docs.digitalearthafrica.org/en/latest/data_specs/Sentinel_3_SYN_VG1_specs.html
+Contact: helpdesk@digitalearthafrica.org
+ManagedBy: "[Digital Earth Africa](https://www.digitalearthafrica.org/)"
+UpdateFrequency: New data are added regularly, usually within a few hours of them being available.
+
+Collabs:
+  ASDI:
+    Tags:
+      - satellite imagery
+Tags:
+  - aws-pds
+  - earth observation
+  - geospatial
+  - natural resource
+  - satellite imagery
+  - deafrica
+  - stac
+  - cog
+License: |
+  DE Africa makes this data available under the Creative Commons Attribute 4.0 license https://creativecommons.org/licenses/by/4.0/.
+Resources:
+  - Description: Digital Earth Africa Sentinel-3 Synergy Level-2 Vegetation
+    ARN: arn:aws:s3:::deafrica-sentinel-3-synergy-vegetation/Sentinel-3/SYN/SY_2_VG1/
+    Region: af-south-1
+    Type: S3 Bucket
+    RequesterPays: False
+    Explore:
+    - '[STAC V1.0.0 endpoint](https://explorer.digitalearth.africa/products/s3_syn_2_vg1)'
+    - '[Browse Bucket](https://awslabs.github.io/aws-js-s3-explorer/?region=af-south-1&bucket=deafrica-sentinel-3-synergy-vegetation&prefix=Sentinel-3/SYN/SY_2_VG1/)'
+  - Description: "[S3 Inventory](https://docs.aws.amazon.com/AmazonS3/latest/dev/storage-inventory.html#storage-inventory-contents)"
+    ARN: arn:aws:s3:::deafrica-services-inventory
+    Region: af-south-1
+    Type: S3 Bucket
+  - Description: Notifications for new Sentinel-3 Level-2 VG1 SYN
+    ARN: arn:aws:sns:af-south-1:543785577597:deafrica-sentinel-3-synergy-vegetation-scene-topic
+    Region: af-south-1
+    Type: SNS Topic
+  - Description: Bucket creation event notification, can subscribe with [Lambda](https://aws.amazon.com/lambda/) or [SQS](https://aws.amazon.com/sqs/). Message sent by the s3 bucket for all object create events.
+    ARN: arn:aws:sns:af-south-1:543785577597:deafrica-services-topic
+    Region: af-south-1
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Get to Know a Dataset: [Digital Earth Africa Sentinel-3 Synergy Level-2 Vegetation]"
+      URL: https://github.com/digitalearthafrica/deafrica-direct-access/blob/main/Datasets/open-data-examples/Sentinel_3_VG1/get-to-know-a-dataset.ipynb
+      AuthorName: Digital Earth Africa Contributors
+    - Title: Digital Earth Africa Training
+      URL: http://learn.digitalearthafrica.org/
+      AuthorName: Digital Earth Africa Contributors
+  Tools & Applications:
+    - Title: "Digital Earth Africa Explorer"
+      URL: https://explorer.digitalearth.africa/products/
+      AuthorName: Digital Earth Africa Contributors
+    - Title: "Digital Earth Africa web services"
+      URL: https://ows.digitalearth.africa
+      AuthorName: Digital Earth Africa Contributors
+    - Title: "Digital Earth Africa Map"
+      URL: https://maps.digitalearth.africa/
+      AuthorName: Digital Earth Africa Contributors
+    - Title: "Digital Earth Africa Sandbox"
+      URL: https://sandbox.digitalearth.africa/
+      AuthorName: Digital Earth Africa Contributors
+    - Title: "Digital Earth Africa Notebook Repo"
+      URL: https://github.com/digitalearthafrica/deafrica-sandbox-notebooks
+      AuthorName: Digital Earth Africa Contributors
+    - Title: "Digital Earth Africa Geoportal"
+      URL: https://www.africageoportal.com/pages/digital-earth-africa
+      AuthorName: Digital Earth Africa Contributors
