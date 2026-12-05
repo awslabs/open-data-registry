@@ -1,13 +1,13 @@
-Name: "Project Zeta: NISAR Radar Change Maps (L-band and S-band)"
+Name: "Project Zeta: NISAR Radar Change Maps"
 Description: |
-  Tested maps of land and ice change made from NISAR, the NASA-ISRO synthetic aperture radar satellite, which sees nearly
-  all of Earth's land and ice every 12 days through cloud and darkness. The dataset holds change maps for twelve kinds of
-  change (wildfire burn scars, floods and wetlands, earthquake and volcanic ground motion, subsidence, forest clearing,
-  forest biomass, glacier flow, sea ice, crop types, soil moisture, and built-up land) at published sites on seven
-  continents, and statewide products for Texas and Tennessee that combine NISAR with other public data. Every published
-  layer passed a rule written before scoring, against an independent reference, and the checks that did not pass are
-  listed with the ones that did. Web layers are PMTiles and analysis layers are Cloud-Optimized GeoTIFFs, with CSV,
-  GeoJSON, and JSON summaries and a catalog of every site and layer.
+  Tested maps of land and ice change made from the L-band radar of NISAR, the NASA-ISRO synthetic aperture radar
+  satellite, which sees nearly all of Earth's land and ice every 12 days through cloud and darkness. The dataset holds
+  change maps for twelve kinds of change (wildfire burn scars, floods and wetlands, earthquake ground motion, volcanic
+  ground motion, subsidence, forest clearing, forest biomass, glacier flow, sea ice, crop types, soil moisture, and
+  built-up land) at published sites on seven continents, and statewide products for Texas and Tennessee that combine
+  NISAR with other public data. Every published layer passed a rule written before scoring, against an independent
+  reference, and the checks that did not pass are listed with the ones that did. Web layers are PMTiles and analysis
+  layers are Cloud-Optimized GeoTIFFs, with CSV, GeoJSON, and JSON summaries and a catalog of every site and layer.
 Documentation: https://zeta.inspiredk.org/docs/DATA_GUIDE.md
 Contact: IK@InspiredK.org
 ManagedBy: "[InspiredK.org](https://www.inspiredk.org)"
@@ -28,9 +28,12 @@ Tags:
   - cog
 License: |
   Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
-  Required attribution: Project Zeta: Adel Sisy (https://www.InspiredK.org).
-  NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC. NISAR S-band data courtesy ISRO/NRSC via Bhoonidhi.
-Citation: "Project Zeta: Adel Sisy (https://www.InspiredK.org), CC BY 4.0. NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC; NISAR S-band data courtesy ISRO/NRSC via Bhoonidhi."
+  Attribution is required. Anyone who uses, shares, or adapts these data, or anything made from them, must credit
+  "Project Zeta: Adel Sisy (https://www.InspiredK.org)", link the license, and say whether the data were changed.
+  Example credit line: Source: Project Zeta: Adel Sisy (https://www.InspiredK.org), CC BY 4.0.
+  NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC. The full clause is in the bucket's README.txt
+  and docs/LICENSE.txt.
+Citation: "Project Zeta: Adel Sisy (https://www.InspiredK.org), CC BY 4.0. NISAR L-band data courtesy NASA/JPL-Caltech and ISRO via the ASF DAAC."
 Resources:
   - Description: >-
       Change maps as PMTiles and Cloud-Optimized GeoTIFFs with CSV, GeoJSON, and JSON summaries. data/sites/ holds the
@@ -40,6 +43,7 @@ Resources:
     Region: us-west-2
     Type: S3 Bucket
     Explore:
+      - "[Browse Bucket](https://zeta-inspiredk-org.s3.us-west-2.amazonaws.com/index.html)"
       - "[Project Zeta website](https://zeta.inspiredk.org)"
   - Description: Notifications when new objects are added to the bucket; subscribe with SQS or Lambda.
     ARN: arn:aws:sns:us-west-2:499619347927:zeta-inspiredk-org-object_created
@@ -47,7 +51,7 @@ Resources:
     Type: SNS Topic
 DataAtWork:
   Tutorials:
-    - Title: "Get To Know A Dataset: Project Zeta: NISAR Radar Change Maps (L-band and S-band)"
+    - Title: "Get To Know A Dataset: Project Zeta: NISAR Radar Change Maps"
       URL: https://github.com/InspiredK-organization/Zeta/blob/main/zeta-inspiredk-org/get-to-know-a-dataset.ipynb
       NotebookURL: https://github.com/InspiredK-organization/Zeta/blob/main/zeta-inspiredk-org/get-to-know-a-dataset.ipynb
       AuthorName: InspiredK.org
