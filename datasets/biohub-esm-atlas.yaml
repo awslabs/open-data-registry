@@ -7,7 +7,7 @@ Description: >-
 
   <br/><br/>**ESM Atlas v1 (current)** is available under `s3://esm-protein-atlas/v1/` and contains the protein sequences, ESMC 6B SAE features, SAE-based clusters, and ESMFold2 structures described above.
 
-  <br/><br/>**Original ESM Metagenomic Atlas (archive)** contains the 2022 release (v0) and its 2023 update (v2023_02), under `s3://esm-protein-atlas/archive/public-files/esmatlas/`. These releases contain predicted structures for metagenomic proteins from MGnify generated with the original ESMFold, alongside sequences, ESM-2 embeddings, Foldseek databases, and metadata. The archive also includes a high-quality 30% sequence-identity cluster subset. These historical releases are preserved for reproducibility and are not updated.
+  <br/><br/>**Original ESM Metagenomic Atlas (archive)** contains the 2022 release (v0) and its 2023 update (v2023_02), under `s3://esm-protein-atlas/archive/public-files/esmatlas/`, with additional per-protein structures, metadata, and embeddings under `s3://esm-protein-atlas/archive/public-files/esmfold/`. The legacy structure API reads from both prefixes. These releases contain predicted structures for metagenomic proteins from MGnify generated with the original ESMFold, alongside sequences, ESM-2 embeddings, Foldseek databases, and metadata. The archive also includes a high-quality 30% sequence-identity cluster subset. These historical releases are preserved for reproducibility and are not updated.
 
   <br/><br/>The dataset is accessible via AWS CLI. A companion data explorer is available at https://biohub.ai/esmc/atlas.
 Documentation: https://docs.biohub.ai/learn/guides/esm-atlas
@@ -31,7 +31,7 @@ License: |
 
   <br/><br/>**Original ESM Metagenomic Atlas (v0 and v2023_02)**<br/><br/>
 
-  The original ESM Metagenomic Atlas data, including all files in [s3://esm-protein-atlas/archive/public-files/esmatlas/](https://esm-protein-atlas.s3.us-west-2.amazonaws.com/?list-type=2&prefix=archive/public-files/esmatlas/&delimiter=/), is made available by Chan Zuckerberg Biohub, Inc. under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. A copy of the license is available at [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/).
+  The original ESM Metagenomic Atlas data, including all files in [s3://esm-protein-atlas/archive/public-files/esmatlas/](https://esm-protein-atlas.s3.us-west-2.amazonaws.com/?list-type=2&prefix=archive/public-files/esmatlas/&delimiter=/) and [s3://esm-protein-atlas/archive/public-files/esmfold/](https://esm-protein-atlas.s3.us-west-2.amazonaws.com/?list-type=2&prefix=archive/public-files/esmfold/&delimiter=/), is made available by Chan Zuckerberg Biohub, Inc. under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. A copy of the license is available at [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/).
 
   <br/><br/>**Datasets Incorporating Third-Party Data**<br/><br/>
 
@@ -62,6 +62,10 @@ Resources:
   - Description: >-
       Original ESM Metagenomic Atlas (archive). v0 (2022) and v2023_02 releases, including sequences, original ESMFold structures, ESM-2 embeddings, Foldseek databases, metadata, and the high-quality 30% sequence-identity cluster subset.
     ARN: arn:aws:s3:::esm-protein-atlas/archive/public-files/esmatlas/
+    Region: us-west-2
+    Type: S3 Bucket
+  - Description: Original ESM Metagenomic Atlas (archive). Additional per-protein structures, metadata, and embeddings used by the legacy structure API alongside the esmatlas archive.
+    ARN: arn:aws:s3:::esm-protein-atlas/archive/public-files/esmfold/
     Region: us-west-2
     Type: S3 Bucket
 DataAtWork:
