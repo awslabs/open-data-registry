@@ -1,0 +1,27 @@
+Name: Tor Network Health Data
+Description: >
+  Proposed Parquet exports from the Tor Project network-health datastore:
+  relay and provider-sanitized bridge status observations, daily relay and
+  bridge usage statistics, hourly relay churn measures, and IP-to-ASN/country
+  reference lookups. The data and S3 layout are not yet published.
+Documentation: https://gitlab.torproject.org/tpo/network-health/analysis/-/blob/main/docs/tor-network-health-datastore-schema.md
+Contact: network-health@lists.torproject.org
+ManagedBy: The Tor Project
+UpdateFrequency: Daily
+Tags:
+  - aws-pds
+  - internet
+  - network traffic
+  - statistics
+  - infrastructure
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Resources: [] # TODO: Add the public S3 bucket ARN, region, and Parquet resource description after the sponsored account and bucket are ready.
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Tor Network Health Data"
+      URL: https://gitlab.torproject.org/tpo/network-health/analysis/-/blob/main/open-data-examples/README.md
+      NotebookURL: https://gitlab.torproject.org/tpo/network-health/analysis/-/blob/main/open-data-examples/tor-network-health/get-to-know-a-dataset.ipynb
+      AuthorName: The Tor Project
+      AuthorURL: https://www.torproject.org/
+      Services:
+        - Amazon S3
