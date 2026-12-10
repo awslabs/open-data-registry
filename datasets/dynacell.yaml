@@ -11,7 +11,10 @@ Description: |
   adenocarcinoma cells acquired on the Mantis correlative label-free and light-sheet
   fluorescence microscope at Biohub, across three conditions (uninfected,
   Zika-infected, Dengue-infected): 24 OZX stores (4 organelle markers x 3 conditions
-  x 2 splits), 262 FOVs, ~620 GB.
+  x 2 splits), 262 FOVs, ~620 GB. These stores were selected and reprocessed from
+  eight Mantis acquisitions of the Infectomics Imaging release
+  (https://registry.opendata.aws/infectomics-imaging/), which holds the complete
+  acquisitions, including channels and fields of view not used here.
 
   The aics-hipsc component contains WTC-11 human induced pluripotent stem cells from
   the Allen Institute hiPSC single-cell image dataset (Viana et al., Nature 2023),
@@ -31,7 +34,7 @@ Description: |
 Documentation: https://github.com/Biohub/VisCy/tree/main/applications/dynacell
 Contact: shalin.mehta@biohub.org
 ManagedBy: "[Biohub](https://www.biohub.org/)"
-UpdateFrequency: As needed - future releases will expand the dataset. Registry Entry Added 2026-05-04, Last Modified 2026-11-25.
+UpdateFrequency: As needed - future releases will expand the dataset. Registry Entry Added 2026-05-04, Last Modified 2026-12-10.
 Tags:
   - aws-pds
   - biology
@@ -64,7 +67,19 @@ DataAtWork:
       URL: https://github.com/Biohub/VisCy/blob/main/applications/dynacell/examples/notebooks/get-to-know-dynacell-dataset.ipynb
       AuthorName: Computational Imaging Group at Biohub
       AuthorURL: https://www.biohub.org/comp-imaging
+    - Title: "3D virtual staining with the DynaCell evaluation suite — train, predict and score from the public bucket"
+      URL: https://github.com/Biohub/VisCy/blob/main/applications/dynacell/docs/3d-virtual-staining-tutorial.md
+      AuthorName: Computational Imaging Group at Biohub
+      AuthorURL: https://www.biohub.org/comp-imaging
   Tools & Applications:
+    - Title: DynaCell evaluation suite project page with interactive viewer
+      URL: https://biohub.github.io/dynacell/
+      AuthorName: Computational Imaging Group at Biohub
+      AuthorURL: https://www.biohub.org/comp-imaging
+    - Title: DynaCell model checkpoints on Hugging Face (mirror of the v1 release checkpoints)
+      URL: https://huggingface.co/biohub/DynaCell
+      AuthorName: Computational Imaging Group at Biohub
+      AuthorURL: https://www.biohub.org/comp-imaging
     - Title: DynaCell virtual-staining demo (interactive Hugging Face Space)
       URL: https://huggingface.co/spaces/biohub/dynacell
       AuthorName: Computational Imaging Group at Biohub
@@ -85,4 +100,8 @@ DataAtWork:
     - Title: "The DynaCell Evaluation Suite for Dynamic 3D Virtual Staining of Live Cells"
       URL: https://arxiv.org/abs/2611.02324
       AuthorName: Kalinin, Zheng, Theodoro, Ivanov, Hirata-Miyasaki, Lee, Liu, Varra, Chandler, Pradeep, Liu, Leonetti, Arias, Huang, Mehta
+      AuthorURL: https://www.biohub.org/comp-imaging
+    - Title: "Mapping Organelle Remodeling Dynamics during Viral Infections"
+      URL: https://doi.org/10.64898/2026.12.06.771648
+      AuthorName: Lee, Pradeep, Hirata-Miyasaki, Khadka, Ivanov, Theodoro, Kanwar, Liu, Bhave, Ferolla Mendonca, Kalinin, Chandler, Varra, Awayan, Sweet, Anderson, Nissan, Mehta, Arias
       AuthorURL: https://www.biohub.org/comp-imaging
