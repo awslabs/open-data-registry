@@ -1,0 +1,38 @@
+Name: "Vintaj MY: dated vintages of Malaysian monetary and financial statistics"
+Description: "Dated versions of the 215 open datasets on data.bnm.gov.my, the data portal of Bank Negara Malaysia (interest rates, exchange rates, loans, deposits, payments), seen at checks every 3 hours since 28 November 2026. The portal shows only its latest figures, so a revised value is gone from it once replaced. Vintaj keeps each version it sees as Parquet: a history table per dataset with when the archive first saw each row and when it saw the row replaced or removed, a table of changed values, and a table of versions with server timestamps. Not affiliated with or endorsed by Bank Negara Malaysia."
+Documentation: https://huggingface.co/datasets/sasateguh/vintaj-my
+Contact: https://github.com/sasateguh/vintaj-my/issues
+ManagedBy: "[Sasa Teguh](https://sasateguh.com)"
+UpdateFrequency: "Every dataset is checked every 3 hours and a new version is stored when its file changes. This bucket is refreshed daily. The dated release 2026.11.29 has its own DOI (10.5281/zenodo.24637903); further dated releases are planned."
+Tags:
+  - economics
+  - financial markets
+  - statistics
+  - parquet
+  - transparency
+License: "Source: Bank Negara Malaysia. Data and information are subject to [Terms of Use for BNM Datasets](https://data.bnm.gov.my/terms-of-use). Values copied from the portal stay under those terms in every table. What Vintaj adds (the vintaj_* timestamps, the structure of the revision and version tables, run logs) is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+Citation: "Malib, A. (2026). Vintaj MY: dated vintages of Malaysian monetary and financial statistics [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24637902"
+Resources:
+  - Description: "Parquet files, one prefix per table so Amazon Athena can read them: a history table per dataset (bnm/sejarah/<dataset>/, each row with the time the archive first saw it and the time it saw it replaced or removed), every changed value (bnm/revisi/), every stored version with the portal's Last-Modified header (bnm/versi/), the catalogue (bnm/katalog/), plus source metadata (JSON) and run logs (JSON lines)."
+    ARN: arn:aws:s3:::vintaj-my
+    Region: ap-southeast-2
+    Type: S3 Bucket
+    RequesterPays: False
+DataAtWork:
+  Tutorials:
+    - Title: "Dated versions of Malaysia's central bank statistics, queryable with Amazon Athena"
+      URL: https://builder.aws.com/content/3N8LQLTGMGL6vduGZYgyOuRrcbN/dated-versions-of-malaysias-central-bank-statistics-queryable-with-amazon-athena
+      AuthorName: Aiman Malib
+      AuthorURL: https://builder.aws.com/community/@aimanmalib
+      Services:
+        - Amazon Athena
+  Tools & Applications:
+    - Title: "vintaj: the archiver that builds this dataset, with a read-only MCP server for as-of queries"
+      URL: https://github.com/sasateguh/vintaj
+      AuthorName: Sasa Teguh
+      AuthorURL: https://sasateguh.com
+  Publications:
+    - Title: "Vintaj MY: an open archive of dated vintages of Malaysian monetary and financial statistics (data descriptor)"
+      URL: https://zenodo.org/records/24637903/files/vintaj-my-deskriptor-en.pdf
+      AuthorName: Malib A
+      AuthorURL: https://orcid.org/0009-0000-1719-9800
