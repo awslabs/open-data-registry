@@ -1,0 +1,66 @@
+Name: National Agriculture Imagery Program (NAIP) Acquisitions
+Description: |
+  USDA National Agriculture Imagery Program (NAIP) aerial imagery of the continental United
+  States, 2024 onward, flight by flight. USDA distributes recent NAIP as county mosaics that
+  combine flights weeks or months apart under one date. Using USDA's seamlines, this dataset
+  cuts them into acquisitions: each is one minute of one aircraft's flight, dated to that
+  minute, as a Cloud-Optimized GeoTIFF (COG) with a STAC Item. A state's acquisitions are added
+  as USDA publishes its seamlines. USDA's original county mosaics (MrSID) are included as
+  delivered. Imagery is 4-band (red, green, blue, near-infrared), 8-bit, at 30 cm or 60 cm.
+  Acquisitions are currently cut from county mosaics that USDA compresses about 40:1 with a
+  lossy codec ([what the compression costs](https://github.com/EarthLegend/naip-open-data/blob/main/docs/compression.md));
+  for lossless quarter quads, see NAIP on AWS.
+Documentation: https://github.com/EarthLegend/naip-open-data
+Contact: aws-ops+naip-ccm@legend.earth
+ManagedBy: "[Legend AI](https://legend.earth)"
+UpdateFrequency: >-
+  New imagery is added as USDA delivers it. USDA posts a state's county mosaics three to six
+  months after the flying season, and its seamlines separately; once the seamlines arrive,
+  acquisitions are cut over the counties delivered, and more as further counties arrive. Each
+  state is flown every two to three years.
+Tags:
+  - aws-pds
+  - aerial imagery
+  - agriculture
+  - earth observation
+  - geospatial
+  - land cover
+  - land use
+  - natural resource
+  - cog
+  - stac
+License: |
+  NAIP imagery is a work of the US Government and is in the public domain. Please credit
+  "USDA Farm Service Agency, National Agriculture Imagery Program (NAIP)".
+Citation: "Imagery: USDA Farm Service Agency, National Agriculture Imagery Program (NAIP)."
+Resources:
+  - Description: >-
+      NAIP acquisitions (2024 on, under naip-acquisitions/) as Cloud-Optimized GeoTIFFs with
+      PNG thumbnails, and USDA's original county mosaics (MrSID, 2024 on, under naip-ccm/)
+      with USDA's metadata and each state's seamlines. Every file has a STAC 1.1.0 Item; the
+      static STAC catalog starts at catalog.json, and each collection's Items are also in one
+      stac-geoparquet file. Paths run state/year/ (and state/year/YYYYMMDD/ for
+      acquisitions), with a folder per Item.
+    ARN: arn:aws:s3:::naip-cogs
+    Region: us-west-2
+    Type: S3 Bucket
+    RequesterPays: False
+    Explore:
+      - "[Browse the STAC catalog](https://radiantearth.github.io/stac-browser/#/external/naip-cogs.s3.us-west-2.amazonaws.com/catalog.json)"
+      - "[Documentation](https://github.com/EarthLegend/naip-open-data/tree/main/docs)"
+  - Description: >-
+      Notifications for new objects in the bucket. Subscribe with Amazon SQS or AWS Lambda.
+    ARN: arn:aws:sns:us-west-2:265603449739:naip-cogs-object_created
+    Region: us-west-2
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: NAIP Acquisitions"
+      URL: https://github.com/EarthLegend/naip-open-data/blob/main/notebooks/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/EarthLegend/naip-open-data/blob/main/notebooks/get-to-know-a-dataset.ipynb
+      AuthorName: Legend AI
+      AuthorURL: https://legend.earth
+      Services:
+        - Amazon S3
+ADXCategories:
+  - Environmental Data
