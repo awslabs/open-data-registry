@@ -1,0 +1,23 @@
+Name: MetricsHour Geographic Revenue by Country
+Description: Company revenue by country for 353 US-listed companies, parsed from SEC 10-K and 20-F filings. 9,417 revenue lines across FY2023-FY2026, with country shares, fiscal year, accession numbers and source filing references.
+Documentation: https://metricshour.com/research/datasets/geo-revenue/
+Contact: hello@metricshour.com
+ManagedBy: MetricsHour
+UpdateFrequency: Updated as new annual filings are published.
+Tags:
+  - economics
+  - financial markets
+  - market data
+  - csv
+License: MIT, see https://metricshour.com/terms/
+Resources:
+  - Description: SEC EDGAR geographic revenue breakdowns for 353 companies, revenue lines by country (CSV) and company directory (CSV)
+    ARN: arn:aws:s3:::metricshour-open-data
+    Region: us-east-1
+    Type: S3 Bucket
+DataAtWork:
+  Tools & Applications:
+    - Title: edgar-geo-revenue Python package
+      URL: https://pypi.org/project/edgar-geo-revenue/
+      AuthorName: MetricsHour
+      AuthorURL: https://metricshour.com/
