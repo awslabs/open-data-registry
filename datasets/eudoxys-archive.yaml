@@ -1,0 +1,63 @@
+Name: Eudoxys US County Load and Weather Archive
+Description: |
+  Hourly weather and electric load data for every county of the contiguous
+  United States (3,108 counties in 48 states and the District of Columbia),
+  in the Western (WECC), Eastern and Texas (ERCOT) interconnections. Weather
+  files hold hourly temperature, humidity and solar irradiance of each county
+  for each year from 2018 to the last complete year, aggregated from the NREL
+  National Solar Radiation Database (NSRDB). Load files hold the 2018 hourly
+  residential and commercial load of each county by end use (from NREL
+  ResStock and ComStock), the 2018 load of each sector, and hourly total load
+  estimates for later years computed from each year's weather. Every file is a
+  small gzipped CSV table with one row per hour, so a county-year can be read
+  directly into pandas, R or a spreadsheet. The data are built and checked by
+  the open-source Eudoxys archive, weather and loads packages.
+Documentation: https://github.com/eudoxys/archive/blob/main/opendata/DATASET.md
+Contact: https://github.com/eudoxys/archive/issues
+ManagedBy: "[Eudoxys Sciences LLC](https://www.eudoxys.com/)"
+UpdateFrequency: Monthly. The weather of a year is added once NSRDB publishes it, and load estimates of a year follow its weather.
+Tags:
+  - aws-pds
+  - electricity
+  - energy
+  - energy modeling
+  - weather
+  - meteorological
+  - solar
+  - time series forecasting
+  - sustainability
+  - infrastructure
+  - csv
+License: |
+  The data are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+  They are derived from NREL data (NSRDB, CC BY 3.0 US; ResStock, ComStock and county industrial energy use, CC BY 4.0), whose attributions are listed in the [documentation](https://github.com/eudoxys/archive/blob/main/opendata/DATASET.md#license-and-attribution).
+Citation: Chassin, David P., "US load and weather data archive for Eudoxys packages" (2026). Eudoxys Sciences LLC. https://www.eudoxys.com/archive
+Resources:
+  - Description: Hourly county weather (weather/ST/COUNTY/W_YYYY.csv.gz) and hourly county loads (loads/ST/COUNTY/*.csv.gz) as gzipped CSV files, one row per hour in UTC
+    ARN: arn:aws:s3:::eudoxys-archive
+    Region: us-west-2
+    Type: S3 Bucket
+    Explore:
+      - '[Browse Bucket](https://eudoxys-archive.s3.us-west-2.amazonaws.com/index.html)'
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Eudoxys US County Load and Weather Archive"
+      URL: https://github.com/eudoxys/archive/blob/main/opendata/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/eudoxys/archive/blob/main/opendata/get-to-know-a-dataset.ipynb
+      AuthorName: David P. Chassin
+      AuthorURL: https://www.eudoxys.com/
+      Services:
+        - Amazon S3
+  Tools & Applications:
+    - Title: archive - Python package and command that builds, checks and updates this dataset
+      URL: https://github.com/eudoxys/archive
+      AuthorName: Eudoxys Sciences LLC
+      AuthorURL: https://www.eudoxys.com/
+    - Title: weather - Python package that returns hourly NSRDB county weather as pandas data frames, reading this dataset first
+      URL: https://github.com/eudoxys/weather
+      AuthorName: Eudoxys Sciences LLC
+      AuthorURL: https://www.eudoxys.com/
+    - Title: loads - Python package that models hourly county electric loads from public data, reading this dataset first
+      URL: https://github.com/eudoxys/loads
+      AuthorName: Eudoxys Sciences LLC
+      AuthorURL: https://www.eudoxys.com/
