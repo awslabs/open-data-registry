@@ -1,5 +1,5 @@
 Name: MetricsHour Geographic Revenue by Country
-Description: Company revenue by country for 410 US-listed companies, parsed from SEC 10-K and 20-F filings. 9,919 rows across FY2023-FY2026, with country shares, fiscal year, accession numbers and source filing references.
+Description: Company revenue by country for 410 US-listed companies, parsed from SEC Form 10-K (393 companies) and Form 20-F (17 companies) filings. 9,919 rows across FY2023-FY2026, with country shares, fiscal year, accession numbers and source filing references.
 Documentation: https://metricshour.com/research/datasets/geo-revenue/
 Contact: data@metricshour.com
 ManagedBy: MetricsHour
@@ -10,6 +10,7 @@ Tags:
   - market data
   - csv
 License: MIT, see https://metricshour.com/terms/
+Citation: MetricsHour Geographic Revenue by Country. Zenodo. https://doi.org/10.5281/zenodo.25126033
 Resources:
   - Description: SEC EDGAR geographic revenue breakdowns for 410 companies, 9,919 rows, revenue lines by country (CSV) and company directory (CSV)
     ARN: arn:aws:s3:::metricshour-open-data
@@ -19,5 +20,9 @@ DataAtWork:
   Tools & Applications:
     - Title: edgar-geo-revenue Python package
       URL: https://pypi.org/project/edgar-geo-revenue/
+      AuthorName: MetricsHour
+      AuthorURL: https://metricshour.com/
+    - Title: MetricsHour Geographic Revenue by Country on Kaggle
+      URL: https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows
       AuthorName: MetricsHour
       AuthorURL: https://metricshour.com/
