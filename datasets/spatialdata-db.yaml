@@ -1,0 +1,57 @@
+Name: SpatialData-DB
+Description: SpatialData-DB is a public collection of spatial omics datasets. Spatial omics measures genes, proteins or metabolites in tissue while keeping the position of each measurement. We collect published datasets from many repositories, convert each one to the open SpatialData format, and annotate it with ontology terms for organism, tissue and disease. The collection holds more than 20,000 datasets from over 20 technologies, and a Parquet catalog lets users select datasets before downloading any data. Each dataset keeps its original license and a link to its source.
+Documentation: https://spatialdata-db.readthedocs.io/en/latest/intro/data-overview.html
+Contact: https://github.com/theislab/spatialdata-db-client/issues
+ManagedBy: "[Helmholtz Munich, Institute of Computational Biology](https://www.helmholtz-munich.de/en/icb)"
+UpdateFrequency: New datasets are added continuously. Dated catalog releases are published about every two weeks.
+Tags:
+  - spatial omics
+  - spatial transcriptomics
+  - transcriptomics
+  - single-cell transcriptomics
+  - life sciences
+  - biology
+  - Homo sapiens
+  - Mus musculus
+  - imaging
+  - microscopy
+  - histopathology
+  - machine learning
+  - zarr
+  - parquet
+License: Original license kept per dataset and listed in the catalog's `license` column. Most datasets are CC0 1.0, CC BY 4.0 or under NCBI GEO and EMBL-EBI terms; about 6% are CC BY-NC or CC BY-NC-SA. The Python client can filter to datasets cleared for commercial use.
+Citation: TODO (preprint)
+Resources:
+  - Description: SpatialData Zarr stores (OME-Zarr images, Zarr tables, Parquet points and shapes), one store per dataset, and the dataset catalog in Parquet.
+    ARN: arn:aws:s3:::TODO-bucket-name
+    Region: eu-central-1
+    Type: S3 Bucket
+  - Description: Notifications for new objects
+    ARN: arn:aws:sns:eu-central-1:TODO-account-id:TODO-topic
+    Region: eu-central-1
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: SpatialData-DB"
+      URL: https://github.com/theislab/open-data-examples/blob/main/spatialdata-db/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/theislab/open-data-examples/blob/main/spatialdata-db/get-to-know-a-dataset.ipynb
+      AuthorName: Tim Treis
+      AuthorURL: https://github.com/timtreis
+      Services:
+        - Amazon S3
+  Tools & Applications:
+    - Title: spatialdata-db Python client
+      URL: https://github.com/theislab/spatialdata-db-client
+      AuthorName: Helmholtz Munich
+    - Title: SpatialData-DB website and dataset browser
+      URL: https://www.spatialdata-db.com
+      AuthorName: Helmholtz Munich
+    - Title: SpatialData, the data framework the collection is stored in
+      URL: https://spatialdata.scverse.org
+      AuthorName: scverse
+  Publications:
+    - Title: "SpatialData: an open and universal data framework for spatial omics"
+      URL: https://doi.org/10.1038/s41592-024-02212-x
+      AuthorName: Marconato L, Palla G, Yamauchi KA, Virshup I, Heidari E, Treis T, et al
+ADXCategories:
+  - Healthcare & Life Sciences Data
