@@ -8,9 +8,9 @@ Description: |
   as USDA publishes its seamlines. USDA's original county mosaics (MrSID) are included as
   delivered. Imagery is 4-band (red, green, blue, near-infrared), 8-bit, at 30 cm or 60 cm.
   Acquisitions are currently cut from county mosaics that USDA compresses about 40:1 with a
-  lossy codec ([what the compression costs](https://github.com/EarthLegend/naip-open-data/blob/main/docs/compression.md));
+  lossy codec ([what the compression costs](https://github.com/EarthLegend/naip-acquisitions/blob/main/docs/compression.md));
   for lossless quarter quads, see NAIP on AWS.
-Documentation: https://github.com/EarthLegend/naip-open-data
+Documentation: https://github.com/EarthLegend/naip-acquisitions
 Contact: aws-ops+naip-ccm@legend.earth
 ManagedBy: "[Legend AI](https://legend.earth)"
 UpdateFrequency: >-
@@ -47,7 +47,7 @@ Resources:
     RequesterPays: False
     Explore:
       - "[Browse the STAC catalog](https://radiantearth.github.io/stac-browser/#/external/naip-cogs.s3.us-west-2.amazonaws.com/catalog.json)"
-      - "[Documentation](https://github.com/EarthLegend/naip-open-data/tree/main/docs)"
+      - "[Documentation](https://github.com/EarthLegend/naip-acquisitions/tree/main/docs)"
   - Description: >-
       Notifications for new objects in the bucket. Subscribe with Amazon SQS or AWS Lambda.
     ARN: arn:aws:sns:us-west-2:265603449739:naip-cogs-object_created
@@ -56,8 +56,8 @@ Resources:
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: NAIP Acquisitions"
-      URL: https://github.com/EarthLegend/naip-open-data/blob/main/notebooks/get-to-know-a-dataset.ipynb
-      NotebookURL: https://github.com/EarthLegend/naip-open-data/blob/main/notebooks/get-to-know-a-dataset.ipynb
+      URL: https://github.com/EarthLegend/naip-acquisitions/blob/main/notebooks/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/EarthLegend/naip-acquisitions/blob/main/notebooks/get-to-know-a-dataset.ipynb
       AuthorName: Legend AI
       AuthorURL: https://legend.earth
       Services:
