@@ -39,6 +39,10 @@ Resources:
     Type: S3 Bucket
     Explore:
       - '[Browse Bucket](https://eudoxys-archive.s3.us-west-2.amazonaws.com/index.html)'
+  - Description: Notifications for new archive files
+    ARN: arn:aws:sns:us-west-2:ACCOUNT_ID:eudoxys-archive-object_created
+    Region: us-west-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: Eudoxys US County Load and Weather Archive"
