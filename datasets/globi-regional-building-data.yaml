@@ -14,10 +14,8 @@ Description: |
   paired climate and decarbonization/resilience experiments (`energy_and_peak`,
   `overheating`, and `emissions_by_building`). Cryptographic provenance and
   version catalogs are maintained in the globi-data GitHub repository.
-
-  Draft: bucket ARN and region are placeholders pending AWS Open Data onboarding.
 Documentation: https://github.com/MITSustainableDesignLab/globi-data/blob/main/docs/PUBLIC-DATA.md
-Contact: sd-lab-admin@mit.edu
+Contact: daryag@mit.edu
 ManagedBy: "[MIT Sustainable Design Lab](https://sustainability.mit.edu/)"
 UpdateFrequency: |
   Immutable versioned releases (`v001`, `v002`, ...): new prefixes are added when
@@ -46,8 +44,6 @@ Tags:
   - parquet
   - simulations
   - model
-RegistryEntryAdded: "2026-11-16"
-RegistryEntryLastModified: "2026-11-16"
 Resources:
   - Description: |
       Regional UBEM **input bundles** under `globi-inputs/<ISO>/<Partner>/vNNN/`:
@@ -55,7 +51,7 @@ Resources:
       mappings, TMY and 2050 SSP2-4.5 FTMY weather files (`.epw`, `.ddy`, `.zip`),
       and `input-version.yml` sha256 manifests (8 regions, 130 files, ~57 MB at
       launch; excludes raw `buildings.geojson`).
-    ARN: arn:aws:s3:::globi-regional-building-data
+    ARN: arn:aws:s3:::globi-regional-building-data/globi-inputs/
     Region: us-east-1
     Type: S3 Bucket
     RequesterPays: false
@@ -69,7 +65,7 @@ Resources:
       `energy_and_peak.parquet`, `overheating.parquet`, and
       `emissions_by_building.parquet` (84 Parquet objects across 28 TMY/FTMY
       experiments at launch).
-    ARN: arn:aws:s3:::globi-regional-building-data
+    ARN: arn:aws:s3:::globi-regional-building-data/globi-public/
     Region: us-east-1
     Type: S3 Bucket
     RequesterPays: false
@@ -78,6 +74,13 @@ Resources:
       - "[Experiment provenance manifests](https://github.com/MITSustainableDesignLab/globi-data/tree/main/outputs/runs)"
 DataAtWork:
   Tutorials:
+    - Title: "Get To Know A Dataset: GloBI Regional Building Inventory Data"
+      URL: https://github.com/MITSustainableDesignLab/globi-data/blob/main/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/MITSustainableDesignLab/globi-data/blob/main/get-to-know-a-dataset.ipynb
+      AuthorName: MIT Sustainable Design Lab
+      AuthorURL: https://sustainability.mit.edu/
+      Services:
+        - Amazon S3
     - Title: Querying and downloading GloBI inputs and Parquet results on AWS
       URL: https://github.com/MITSustainableDesignLab/globi-data/blob/main/docs/PUBLIC-DATA.md#accessing-the-data-no-aws-account-required
       AuthorName: MIT Sustainable Design Lab
