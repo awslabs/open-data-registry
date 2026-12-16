@@ -1,0 +1,29 @@
+Name: Hubble Source Catalog v3 (HSCv3)
+Description: The Hubble Source Catalog is a catalog of objects detected in images in the Hubble Legacy Archive. By using multiple observations, sub-pixel resolution—under a few milliarcseconds—is achieved. This catalog is in [HATS format](https://hats.readthedocs.io/en/stable/).
+Documentation: https://outerspace.stsci.edu/spaces/hsc/overview
+Contact: archive@stsci.edu
+ManagedBy: "[Space Telescope Science Institute](http://www.stsci.edu/)"
+Citation: Please see the [HSC acknowledgement page](https://archive.stsci.edu/publishing/mission-acknowledgements#section-1d3a0ef9-2555-4b4d-a7c1-f8defe5472c1) for full citation instructions.
+UpdateFrequency: Never
+Tags:
+  - astronomy
+  - aws-pds
+License: Public domain ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). Attribution requested for refereed scientific papers.
+Resources:
+  - Description: 
+    ARN: arn:aws:s3:::stpubdata/mast/public/hsc/hats/hsc_v3/
+    Region: us-east-1
+    Type: S3 Bucket
+    RequesterPays: False
+  - Description: Notifications for new data
+    ARN: arn:aws:sns:us-east-1:879230861493:stpubdata/mast/public/hsc/hats/hsc_v3/
+    Region: us-east-1
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: Creating a Color-Magnitude Diagram of the Small Magellanic CLoud with HSC Data
+      URL: https://spacetelescope.github.io/mast_notebooks/notebooks/HSC/HSCV3_SMC_API/hscv3_smc_api.html
+      AuthorName: MAST
+    - Title: Exploring HATS Catalogs
+      URL: https://docs.lsdb.io/en/latest/tutorials/catalog_object.html
+      AuthorName: LSDB
