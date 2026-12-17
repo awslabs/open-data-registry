@@ -49,6 +49,10 @@ Resources:
     Type: S3 Bucket
     Explore:
       - '[Browse Bucket](https://ceres-himawari-ahi-lsr.s3.us-west-2.amazonaws.com/index.html)'
+  - Description: "Notifications for new data in s3://ceres-himawari-ahi-lsr. Users can subscribe to this SNS topic with [AWS Lambda](https://aws.amazon.com/lambda/) or [AWS Simple Queue Service](https://aws.amazon.com/sqs/)."
+    ARN: arn:aws:sns:us-west-2:100995727399:ceres-himawari-ahi-lsr-object_created
+    Region: us-west-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: "Get To Know A Dataset: Himawari-8/9 AHI Land Surface Reflectance"
