@@ -1,0 +1,31 @@
+Name: Sidewalks Seen from the Street - Labeled Frames from Manhattan, New York City
+Description: Real city sidewalks filmed from road-facing vehicle cameras stopped beside the curb in Manhattan, New York City, including a market rush, a work-zone sidewalk under scaffolding, cyclists and delivery riders, a hospital entrance with wheelchairs, and a curbside cone line. Frames are sampled one a second and labeled with bounding boxes for person, bicycle, wheelchair, traffic cone and scaffolding, in COCO JSON with train, validation and test splits made by clip. Boxes come from an object detector and tracker and were checked and corrected by eye. Faces are blurred on every frame, and no exact locations, dates or times are included.
+Documentation: https://roaddata-sidewalks-open.s3.amazonaws.com/sidewalks-seen-from-the-street/README.md
+Contact: https://roaddata.ai/contact/?topic=sidewalks
+ManagedBy: "[RoadData.AI](https://catalog.roaddata.ai/)"
+UpdateFrequency: New versions are added as more sidewalk scenes are labeled.
+Tags:
+  - computer vision
+  - object detection
+  - labeled
+  - autonomous vehicles
+  - robotics
+  - transportation
+  - urban
+  - cities
+  - machine learning
+License: Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/
+Citation: Sidewalks Seen from the Street, RoadData.AI, https://catalog.roaddata.ai/
+Resources:
+  - Description: JPEG frames with COCO JSON annotations, one folder per split (train, valid, test), plus README and license.
+    ARN: arn:aws:s3:::roaddata-sidewalks-open
+    Region: us-east-1
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+  Tools & Applications:
+    - Title: Sidewalks Seen from the Street on Roboflow Universe (YOLO, Pascal VOC and other export formats)
+      URL: https://universe.roboflow.com/roaddataai/sidewalks-seen-from-the-street
+      AuthorName: RoadData.AI
+      AuthorURL: https://catalog.roaddata.ai/
+  Publications:
