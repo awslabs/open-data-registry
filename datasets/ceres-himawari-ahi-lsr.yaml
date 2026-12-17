@@ -6,8 +6,8 @@ Description: >-
   onward. TOA reflectance in six bands (0.47, 0.51, 0.64, 0.86, 1.6 and
   2.3 um) is atmospherically corrected with a 6SV radiative-transfer emulator driven by
   CAMS EAC4 aerosol, water vapour and ozone. Data are gridded at 0.01 deg
-  (bands 1-4) and 0.02 deg (bands 5-6) as GeoTIFF (Cloud Optimized GeoTIFF, COG), with a cloud mask and
-  the CAMS aerosol optical thickness for each scene.
+  (bands 1-4) and 0.02 deg (bands 5-6) as GeoTIFF (Cloud Optimized GeoTIFF, COG), with a cloud mask
+  for each scene.
 Documentation: https://github.com/Lw46/himawari-ahi-lsr
 Contact: https://github.com/Lw46/himawari-ahi-lsr/issues
 ManagedBy: "[Center for Environmental Remote Sensing (CEReS), Chiba University](https://ceres.chiba-u.jp/)"
@@ -37,9 +37,7 @@ Resources:
       data/cog/YYYY/MM/DD/H08_YYYYMMDD_HHMM_BXX_SR.tif (XX = 01-06; HHMM = scene start time, UTC,
       every 10 min). int16, scale factor 0.0001, nodata -32768 (ocean and missing
       input); clouds are not masked in the SR files - use the cloud mask; EPSG:4326; B01-B04 12000 x 12000 at
-      0.01 deg, B05-B06 6000 x 6000 at 0.02 deg; tiled, ZSTD-compressed. The companion
-      file H08_YYYYMMDD_HHMM_AOT_QA.tif holds the CAMS 550 nm aerosol optical thickness
-      used in the correction (int16, scale 0.0001, 0.01 deg). The cloud mask
+      0.01 deg, B05-B06 6000 x 6000 at 0.02 deg; tiled, ZSTD-compressed. The cloud mask
       H08_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
       0 (cloudy) to 100 (clear) as uint8 (scale 0.01, nodata 255); pixels >= 95 are treated as clear.
     ARN: arn:aws:s3:::ceres-himawari-ahi-lsr
