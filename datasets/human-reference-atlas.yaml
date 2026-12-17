@@ -3,8 +3,12 @@ Description: |
   The Human Reference Atlas (HRA) is a multiscale, multimodal, three-dimensional atlas of the anatomical
   structures and cells in the healthy human body. The HRA provides standard terminologies and data
   structures for describing specimens, biological structures, and spatial positions linked to existing
-  ontologies. The Human Resource Atlas (HRA) Knowledge Graph (KG) integrates the HRA and related resources
+  ontologies. The Human Reference Atlas Knowledge Graph (HRA KG) integrates the HRA and related resources
   into a unified, semantically-rich data graph designed for querying, visualization, and analysis.
+  The bucket holds every versioned HRA digital object (ASCT+B tables, 3D reference organs, organ mapping
+  antibody panels, ontologies, and more) in source, graph (Turtle, JSON-LD, and other RDF formats), and
+  normalized JSON forms, plus HRA KG release archives, derived data products, and the raw source files
+  each digital object was built from.
 Contact: infoccf@iu.edu
 Documentation: https://docs.humanatlas.io/
 ManagedBy: '[Cyberinfrastructure for Network Science Center (CNS)](https://cns.iu.edu/)'
@@ -14,41 +18,53 @@ Tags:
   - bioinformatics
   - cell biology
   - life sciences
-  - ontology
+  - graph
+  - 3d-mesh
   - SPARQL
-License: '[CC BY](https://creativecommons.org/licenses/by/4.0)'
+License: '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), unless the metadata of an individual digital object states otherwise'
+Citation: Please also cite each digital object you use by the DOI given in its metadata.
 Resources:
-  - Description: Project data files in a public bucket
-    ## TODO: finalize bucket name
+  - Description: |
+      Versioned HRA digital objects (digital-objects/), HRA KG and other release archives (releases/),
+      derived data products in CSV and JSON (data-products/), and raw source files for each digital
+      object version (source/). See README.md at the bucket root for the full layout.
     ARN: arn:aws:s3:::human-reference-atlas
-    Region: us-east-1
+    Region: us-east-2
     Type: S3 Bucket
+    Explore:
+      - '[Browse Bucket](https://human-reference-atlas.s3.us-east-2.amazonaws.com/index.html)'
+  - Description: Notifications for new objects in the bucket
+    ARN: arn:aws:sns:us-east-2:940702769234:human-reference-atlas-object_created
+    Region: us-east-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
     - Title: Human Reference Atlas usage with Amazon S3
       URL: https://github.com/x-atlas-consortia/hra-notebooks/blob/aws-open-data/notebooks/hra-amazon-s3-usage.ipynb
       NotebookURL: https://github.com/x-atlas-consortia/hra-notebooks/blob/aws-open-data/notebooks/hra-amazon-s3-usage.ipynb
       AuthorName: Cyberinfrastructure for Network Science Center (CNS)
-      AuthorURL: cns.iu.edu
+      AuthorURL: https://cns.iu.edu/
+      Services:
+        - Amazon S3
   Tools & Applications:
     - Title: Human Reference Atlas Knowledge Graph Explorer
       URL: https://lod.humanatlas.io
       AuthorName: Cyberinfrastructure for Network Science Center (CNS)
-      AuthorURL: cns.iu.edu
+      AuthorURL: https://cns.iu.edu/
     - Title: Human Reference Atlas Exploration User Interface
       URL: https://apps.humanatlas.io/eui/
       AuthorName: Cyberinfrastructure for Network Science Center (CNS)
-      AuthorURL: cns.iu.edu
+      AuthorURL: https://cns.iu.edu/
     - Title: Human Reference Atlas Exploration API
       URL: https://apps.humanatlas.io/api/
       AuthorName: Cyberinfrastructure for Network Science Center (CNS)
-      AuthorURL: cns.iu.edu
+      AuthorURL: https://cns.iu.edu/
   Publications:
     - Title: 'Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas Construction and Usage'
       URL: https://doi.org/10.1038/s41592-024-02563-5
-      AuthorName: Katy Börner, Philip Blood, Jonathan C. Silverstein, Matthew Ruffalo, Sarah A Teichmann, Gloria Pryhuber, Ravi Misra, Jeffrey Purkerson, Jean Fan, John W. Hickey, Gesmira Molla, Chuan Xu, Yun Zhang, Griffin Weber, Yashvardhan Jain, Danial Qaurooni, Yongxin Kong, HRA Team, Andreas Bueckle, and Bruce W. Herr II
-      AuthorURL: cns.iu.edu
+      AuthorName: Börner K, Blood P, Silverstein JC, Ruffalo M, Teichmann SA, Pryhuber G, et al.
+      AuthorURL: https://cns.iu.edu/
     - Title: Construction, Deployment, and Usage of the Human Reference Atlas Knowledge Graph
       URL: https://doi.org/10.1038/s41597-025-05183-6
-      AuthorName: Andreas Bueckle, Bruce W. Herr II, Josef Hardi, Ellen M Quardokus, Mark A. Musen, and Katy Börner
-      AuthorURL: cns.iu.edu
+      AuthorName: Bueckle A, Herr BW II, Hardi J, Quardokus EM, Musen MA, Börner K
+      AuthorURL: https://cns.iu.edu/
