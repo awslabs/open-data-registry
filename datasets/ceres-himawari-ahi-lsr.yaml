@@ -41,7 +41,7 @@ Resources:
       file H08_YYYYMMDD_HHMM_AOT_QA.tif holds the CAMS 550 nm aerosol optical thickness
       used in the correction (int16, scale 0.0001, 0.01 deg). The cloud mask
       H08_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
-      0 (cloudy) to 1 (clear); pixels >= 0.95 are treated as clear (file encoding to be confirmed).
+      0 (cloudy) to 100 (clear) as uint8 (scale 0.01, nodata 255); pixels >= 95 are treated as clear.
     ARN: arn:aws:s3:::ceres-himawari-ahi-lsr
     Region: us-west-2
     Type: S3 Bucket
