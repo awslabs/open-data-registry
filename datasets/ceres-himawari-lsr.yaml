@@ -1,0 +1,78 @@
+Name: Himawari-8/9 AHI Land Surface Reflectance
+Description: >-
+  Ten-minute land surface reflectance (SR) from the Advanced Himawari Imager (AHI)
+  on the geostationary satellites Himawari-8 and Himawari-9, covering East Asia,
+  Southeast Asia, Oceania and the West Pacific (85E-205E, 60N-60S) from July 2015
+  onward. TOA reflectance in six bands (0.47, 0.51, 0.64, 0.86, 1.6 and
+  2.3 um) is atmospherically corrected with a 6SV radiative-transfer emulator driven by
+  CAMS EAC4 aerosol, water vapour and ozone. Data are gridded at 0.01 deg
+  (bands 1-4) and 0.02 deg (bands 5-6) as GeoTIFF (Cloud Optimized GeoTIFF, COG), with a cloud mask
+  for each scene.
+Documentation: https://github.com/Lw46/himawari-ahi-lsr
+Contact: https://github.com/Lw46/himawari-ahi-lsr/issues
+ManagedBy: "[Center for Environmental Remote Sensing (CEReS), Chiba University](https://ceres.chiba-u.jp/)"
+UpdateFrequency: >-
+  Processing up to 2025 is complete and the archive is being uploaded step by step;
+  after that, new data are added every 1-2 months.
+Tags:
+  - aws-pds
+  - cog
+  - earth observation
+  - satellite imagery
+  - geospatial
+  - land
+  - agriculture
+  - climate
+  - environmental
+  - disaster response
+  - sustainability
+License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) https://creativecommons.org/licenses/by-nc/4.0/
+Citation: >-
+  Li, W., Ichii, K., Zhang, B., Yamamoto, Y., Yang, W., Miura, T., et al. (2025).
+  Estimation and Evaluation of Land Surface Reflectance from a Next-Generation
+  Geostationary Meteorological Satellite, Himawari-8/9 AHI. Journal of the
+  Meteorological Society of Japan. https://doi.org/10.2151/jmsj.2025-005 ;
+  Zhang, B., Ichii, K., Li, W., Yamamoto, Y., Yang, W., Sharma, R. C., et al. (2025).
+  Evaluation of Himawari-8 AHI land surface reflectance at mid-latitudes using LEO
+  sensors with off-nadir observation. Remote Sensing of Environment, 316, 114491.
+  https://doi.org/10.1016/j.rse.2024.114491
+Resources:
+  - Description: >-
+      Land surface reflectance GeoTIFFs, one file per band and scene, path
+      data/cog/YYYY/MM/DD/H0S_YYYYMMDD_HHMM_BXX_SR.tif (H0S = H08 for Himawari-8, H09 for Himawari-9 from 2022-12-13 05:00 UTC; XX = 01-06; HHMM = scene start time, UTC,
+      every 10 min). int16, scale factor 0.0001, nodata -32768 (ocean and missing
+      input); clouds are not masked in the SR files - use the cloud mask; EPSG:4326; B01-B04 12000 x 12000 at
+      0.01 deg, B05-B06 6000 x 6000 at 0.02 deg; tiled, ZSTD-compressed. The cloud mask
+      H0S_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
+      0 (cloudy) to 100 (clear) as uint8 (scale 0.01, nodata 255); pixels >= 95 are treated as clear.
+    ARN: arn:aws:s3:::ceres-himawari-lsr
+    Region: us-west-2
+    Type: S3 Bucket
+    Explore:
+      - '[Browse Bucket](https://ceres-himawari-lsr.s3.us-west-2.amazonaws.com/index.html)'
+  - Description: "Notifications for new data in s3://ceres-himawari-lsr. Users can subscribe to this SNS topic with [AWS Lambda](https://aws.amazon.com/lambda/) or [AWS Simple Queue Service](https://aws.amazon.com/sqs/)."
+    ARN: arn:aws:sns:us-west-2:485100454497:ceres-himawari-lsr-object_created
+    Region: us-west-2
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Himawari-8/9 AHI Land Surface Reflectance"
+      URL: https://github.com/Lw46/himawari-ahi-lsr/blob/main/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/Lw46/himawari-ahi-lsr/blob/main/get-to-know-a-dataset.ipynb
+      AuthorName: Wei Li
+      AuthorURL: https://ceres.chiba-u.jp/lab_wp/ichii/
+      Services:
+        - Amazon S3
+  Publications:
+    - Title: Estimation and Evaluation of Land Surface Reflectance from a Next-Generation Geostationary Meteorological Satellite, Himawari-8/9 AHI
+      URL: https://doi.org/10.2151/jmsj.2025-005
+      AuthorName: Li W, Ichii K, Zhang B, Yamamoto Y, Yang W, Miura T, et al.
+    - Title: Evaluation of Himawari-8 AHI land surface reflectance at mid-latitudes using LEO sensors with off-nadir observation
+      URL: https://doi.org/10.1016/j.rse.2024.114491
+      AuthorName: Zhang B, Ichii K, Li W, Yamamoto Y, Yang W, Sharma RC, et al.
+    - Title: An algorithm for land surface temperature retrieval using three thermal infrared bands of Himawari-8 (cloud mask)
+      URL: https://doi.org/10.2151/jmsj.2018-005
+      AuthorName: Yamamoto Y, Ishikawa H, Oku Y, Hu Z
+    - Title: Uncertainty quantification in land surface temperature retrieved from Himawari-8/AHI data by operational algorithms (cloud mask)
+      URL: https://doi.org/10.1016/j.isprsjprs.2022.07.008
+      AuthorName: Yamamoto Y, Ichii K, Ryu Y, Kang M, Murayama S
