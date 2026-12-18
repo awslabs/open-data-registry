@@ -44,13 +44,13 @@ Resources:
       0.01 deg, B05-B06 6000 x 6000 at 0.02 deg; tiled, ZSTD-compressed. The cloud mask
       H08_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
       0 (cloudy) to 100 (clear) as uint8 (scale 0.01, nodata 255); pixels >= 95 are treated as clear.
-    ARN: arn:aws:s3:::ceres-himawari-ahi-lsr
+    ARN: arn:aws:s3:::ceres-himawari-lsr
     Region: us-west-2
     Type: S3 Bucket
     Explore:
-      - '[Browse Bucket](https://ceres-himawari-ahi-lsr.s3.us-west-2.amazonaws.com/index.html)'
-  - Description: "Notifications for new data in s3://ceres-himawari-ahi-lsr. Users can subscribe to this SNS topic with [AWS Lambda](https://aws.amazon.com/lambda/) or [AWS Simple Queue Service](https://aws.amazon.com/sqs/)."
-    ARN: arn:aws:sns:us-west-2:100995727399:ceres-himawari-ahi-lsr-object_created
+      - '[Browse Bucket](https://ceres-himawari-lsr.s3.us-west-2.amazonaws.com/index.html)'
+  - Description: "Notifications for new data in s3://ceres-himawari-lsr. Users can subscribe to this SNS topic with [AWS Lambda](https://aws.amazon.com/lambda/) or [AWS Simple Queue Service](https://aws.amazon.com/sqs/)."
+    ARN: arn:aws:sns:us-west-2:485100454497:ceres-himawari-lsr-object_created
     Region: us-west-2
     Type: SNS Topic
 DataAtWork:
