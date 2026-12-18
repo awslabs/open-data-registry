@@ -1,0 +1,54 @@
+Name: "CHIMERA-agent: Multimodal Prostate Cancer Decision-Making Dataset"
+Description: |
+  Training data of the [CHIMERA-agent challenge](https://chimera-agent.grand-challenge.org/), an open benchmark for clinical AI agents in prostate cancer care. The dataset follows patients through three clinical decision points: whether to biopsy after MRI (Task 1), which management to offer after biopsy (Task 2), and the risk of biochemical recurrence after radical prostatectomy (Task 3). Each case folder holds the raw imaging (prostate MRI and, where available, H&E-stained biopsy and prostatectomy whole-slide images), a structured prompt that forms an agent's initial context, an EHR-style clinical record (radiology and pathology reports, prior notes, PSA trend, laboratory results, family history) with report and note text generated around the real clinical variables, and precomputed foundation-model embeddings of each image. For Tasks 1 and 2, clinicians provided a reference decision together with the structured reasoning behind it; for Task 3 the label is time to biochemical recurrence with an event indicator. Modalities that are missing in routine care are left empty rather than imputed.
+Documentation: https://github.com/XuananLu/open-data-examples/blob/main/chimera-agent/README.md
+Contact: https://chimera-agent.grand-challenge.org/
+ManagedBy: Radboud University Medical Center
+UpdateFrequency: Not updated
+Tags:
+  - aws-pds
+  - life sciences
+  - cancer
+  - medicine
+  - health
+  - medical imaging
+  - medical image computing
+  - magnetic resonance imaging
+  - radiology
+  - computational pathology
+  - digital pathology
+  - histopathology
+  - machine learning
+  - deep learning
+  - computer vision
+  - natural language processing
+  - benchmark
+  - grand-challenge.org
+License: "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)"
+Resources:
+  - Description: One folder per case, grouped by task. Each case folder contains prostate MRI (MHA, one file per sequence), biopsy and prostatectomy whole-slide images where available (pyramidal TIFF), and JSON files with the structured prompt, the clinical record, precomputed image embeddings, and, for labelled cases, the reference decision or outcome and the clinician reasoning.
+    ARN: arn:aws:s3:::TODO_BUCKET_NAME
+    Region: us-west-2
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: CHIMERA-agent"
+      URL: https://github.com/XuananLu/open-data-examples/blob/main/chimera-agent/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/XuananLu/open-data-examples/blob/main/chimera-agent/get-to-know-a-dataset.ipynb
+      AuthorName: Computational Pathology Group Radboudumc, Nijmegen
+      AuthorURL: https://www.computationalpathologygroup.eu/
+      Services:
+        - Amazon S3
+  Tools & Applications:
+    - Title: CHIMERA-agent challenge
+      URL: https://chimera-agent.grand-challenge.org/
+      AuthorName: Computational Pathology Group Radboudumc, Nijmegen
+      AuthorURL: https://www.computationalpathologygroup.eu/
+    - Title: CHIMERA-agent baseline agent
+      URL: https://github.com/DIAGNijmegen/chimera-agent-baseline
+      AuthorName: Diagnostic Image Analysis Group, Radboudumc, Nijmegen
+      AuthorURL: https://www.diagnijmegen.nl/
+    - Title: CHIMERA-agent evaluation pipeline
+      URL: https://github.com/DIAGNijmegen/CHIMERA-agent/tree/main/evaluation
+      AuthorName: Diagnostic Image Analysis Group, Radboudumc, Nijmegen
+      AuthorURL: https://www.diagnijmegen.nl/
