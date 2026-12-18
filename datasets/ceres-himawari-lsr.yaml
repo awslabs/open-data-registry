@@ -38,11 +38,11 @@ Citation: >-
 Resources:
   - Description: >-
       Land surface reflectance GeoTIFFs, one file per band and scene, path
-      data/cog/YYYY/MM/DD/H08_YYYYMMDD_HHMM_BXX_SR.tif (XX = 01-06; HHMM = scene start time, UTC,
+      data/cog/YYYY/MM/DD/H0S_YYYYMMDD_HHMM_BXX_SR.tif (H0S = H08 for Himawari-8, H09 for Himawari-9 from 2022-12-13 05:00 UTC; XX = 01-06; HHMM = scene start time, UTC,
       every 10 min). int16, scale factor 0.0001, nodata -32768 (ocean and missing
       input); clouds are not masked in the SR files - use the cloud mask; EPSG:4326; B01-B04 12000 x 12000 at
       0.01 deg, B05-B06 6000 x 6000 at 0.02 deg; tiled, ZSTD-compressed. The cloud mask
-      H08_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
+      H0S_YYYYMMDD_HHMM_CM.tif (0.02 deg, 6000 x 6000) gives a clear-sky index from
       0 (cloudy) to 100 (clear) as uint8 (scale 0.01, nodata 255); pixels >= 95 are treated as clear.
     ARN: arn:aws:s3:::ceres-himawari-lsr
     Region: us-west-2
