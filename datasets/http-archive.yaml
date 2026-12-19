@@ -1,0 +1,41 @@
+Name: HTTP Archive
+Description: |
+  HTTP Archive tracks how the web is built at scale through automated monthly crawls of millions of URLs using WebPageTest and headless Chrome. The dataset includes page-level performance metrics, Lighthouse audits, detected technologies, custom DOM/JS/CSS metrics, HTTP request/response metadata, headers, and text response bodies dating back to 2011, stored in Hive-partitioned Apache Parquet format.
+Documentation: https://httparchive.org/docs/guides/aws-s3-archive
+Contact: https://discuss.httparchive.org/
+ManagedBy: "[HTTP Archive](https://httparchive.org/)"
+UpdateFrequency: Monthly (new crawl partitions published following each monthly crawl completion)
+Tags:
+  - aws-pds
+  - internet
+  - web archive
+  - parquet
+  - analytics
+  - archives
+  - analysis ready data
+  - metadata
+License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Resources:
+  - Description: HTTP Archive monthly crawl data (`pages` and `requests` tables) in Hive-partitioned Apache Parquet (ZSTD) format
+    ARN: arn:aws:s3:::httparchive-crawl
+    Region: us-east-1
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: HTTP Archive"
+      URL: https://github.com/HTTPArchive/httparchive.org/blob/main/workbooks/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/HTTPArchive/httparchive.org/blob/main/workbooks/get-to-know-a-dataset.ipynb
+      AuthorName: HTTP Archive
+      AuthorURL: https://httparchive.org/
+      Services:
+        - Amazon Athena
+        - Amazon EMR
+  Tools & Applications:
+    - Title: HTTP Archive Reports
+      URL: https://httparchive.org/reports
+      AuthorName: HTTP Archive
+      AuthorURL: https://httparchive.org/
+    - Title: Web Almanac
+      URL: https://almanac.httparchive.org/
+      AuthorName: HTTP Archive
+      AuthorURL: https://httparchive.org/
