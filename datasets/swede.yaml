@@ -1,0 +1,46 @@
+Name: Snow Water Equivalent Downscaling Emulator (SWEDE) Dataset for the Western United States
+Description: >
+  Daily snow water equivalent (SWE) at 9 km resolution across the western United States for 1850-2100,
+  produced by a deep learning emulator of the Weather Research and Forecasting (WRF) model and applied
+  to the Community Earth System Model version 2 Large Ensemble (CESM2-LE). The emulator was trained on
+  eight dynamically downscaled CESM2-LE members and provides 100 members.
+Documentation: https://github.com/fzhao70/open-data-examples/tree/main/swede
+Contact: fzhao@uwyo.edu, srahimi@uwyo.edu
+ManagedBy: "[Department of Atmospheric Science, University of Wyoming](https://www.uwyo.edu/atsc/)"
+UpdateFrequency: Not updated on a regular schedule. Corrections or new versions will be added as needed.
+Tags:
+  - aws-pds
+  - climate
+  - climate model
+  - climate projections
+  - deep learning
+  - geospatial
+  - hydrology
+  - machine learning
+  - netcdf
+  - simulations
+  - water
+License: "[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)"
+Resources:
+  - Description: Daily 9 km SWE (mm) from SWEDE (100 CESM2-LE members), in NetCDF format with one file per member per year
+    ARN: arn:aws:s3:::swede-snow
+    Region: us-west-2
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: "Get To Know A Dataset: Snow Water Equivalent Downscaling Emulator (SWEDE) Dataset"
+      URL: https://github.com/fzhao70/open-data-examples/blob/main/swede/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/fzhao70/open-data-examples/blob/main/swede/get-to-know-a-dataset.ipynb
+      AuthorName: Fanghe Zhao
+      AuthorURL: https://github.com/fzhao70
+  Tools & Applications:
+    - Title: SWEDE code, training and evaluation scripts, and trained checkpoint
+      URL: https://doi.org/10.5281/zenodo.24852173
+      AuthorName: Fanghe Zhao
+  Publications:
+    - Title: "SWEDE v2: Emulating western US Dynamically Downscaled Snow Water Equivalent from Native CESM2 Large Ensemble"
+      URL: https://doi.org/10.5194/egusphere-2026-7362
+      AuthorName: Zhao F, Rahimi S, Bukovsky M, Thackeray C, Singh K, Norris J, et al.
+    - Title: "SWEDE v1.0: emulating dynamically downscaled snow water equivalent across the western United States depends on training data composition"
+      URL: https://doi.org/10.5194/egusphere-2026-5377
+      AuthorName: Zhao F, Rahimi S, Bukovsky M, Singh K, Thackeray C, Norris J, et al.
