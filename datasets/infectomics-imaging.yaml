@@ -1,59 +1,49 @@
 Name: Infectomics Imaging
 Description: |
-  Infectomics Imaging is a live-cell imaging atlas of how cell and organelle
-  morphology change during viral infection. It is one of three parts of the
-  infectomics resource: the Organelle Box cell lines, this imaging release, and
-  DynaCell, the deep learning framework that profiles and aligns the dynamic
-  cellular responses. Together they let researchers model how perturbations
-  rewire cellular organization.
+  Infectomics Imaging is a live-cell imaging atlas of how cell and organelle morphology change during viral infection. It is one of three parts of the infectomics resource: the Organelle Box cell lines, this imaging release, and DynaCell, the deep learning framework that profiles and aligns the dynamic cellular responses. Together they let researchers model how perturbations rewire cellular organization.
 
-  The release holds 58 imaging acquisitions, recorded between 2024-08-14 and
-  2026-09-25. Each is an OME-Zarr store (OME-NGFF 0.5 on Zarr v3) laid out as a
-  high-content screening plate, one 5D (T, C, Z, Y, X) array per field of view:
-  7,695 fields of view and about 267 TB in all. Every acquisition also has a
-  maximum-intensity-projection companion store (suffix "_mip", 3.9 TB in all)
-  for fast browsing and for 2D analysis.
+  <br/>
+  <br/>
 
-  Two microscopes contribute. The Mantis correlative label-free and light-sheet
-  fluorescence microscope (v1 and v2; 29 acquisitions, 1,263 fields of view,
-  220 TB) follows single cells every 30 minutes through infection. An Andor
-  Dragonfly spinning-disk confocal with brightfield (29 acquisitions, 6,432
-  fields of view, 47 TB) screens the whole cell-line panel every 6 hours.
+  The release holds 58 imaging acquisitions of live A549 human lung adenocarcinoma cells (ATCC CCL-185), recorded between 2024-08-14 and 2026-09-25. Each well carries one GFP-tagged organelle or cell-state marker. Each acquisition is an OME-Zarr store (OME-NGFF 0.5 on Zarr v3) laid out as a high-content screening plate, with one 5D (T, C, Z, Y, X) array per field of view. The bucket holds:
 
-  Each field of view pairs a 3D phase volume, reconstructed from the brightfield
-  z-stack with waveorder, with the fluorescence channels: the well's GFP-tagged
-  organelle marker, an mCherry protease sensor of infection where one is
-  present, and Cytoland virtual-stain predictions of the nucleus and the cell
-  membrane.
+  - 58 full-resolution acquisitions: 7,695 fields of view, about 267 TB.
+  - A maximum-intensity-projection companion store for each acquisition (suffix "_mip", 3.9 TB in all), for fast browsing and 2D analysis.
+  - Curation metadata in every store's tables/obs/obs.parquet, with one row per field of view: the marker, the condition, the perturbation with its NCBI Taxonomy or PubChem identifier, the microscope and its time increment, the voxel size, the cell line with its Cellosaurus identifier, and the provenance of each annotated value.
+  - DynaCLR single-cell embeddings for 43 of the acquisitions under v1/embeddings/E0_DynaCLR_embedding/: 85 Parquet tables, about 21.5 GB, one per acquisition or per acquisition and channel.
+  - The DynaCLR model checkpoint that generated these embeddings, in v1/model_checkpoints/.
+  - The 494,880-point embedding drawn in the Infectomics Atlas, website/embeddings/atlas_viz_timepoints.parquet.
 
-  The biology is live A549 human lung adenocarcinoma cells (ATCC CCL-185), each
-  well carrying one GFP-tagged organelle or cell-state marker, imaged under
-  Dengue virus, Zika virus and herpes simplex virus 1 infection, and under the
-  antiviral MK-0608, bafilomycin A1, oligomycin A and DMSO vehicle. Counted by
-  field of view: 1,546 Zika, 1,577 Dengue, 896 herpes simplex 1, 2,292
-  uninfected, 523 vehicle, 396 MK-0608, 36 bafilomycin A1, 36 oligomycin A,
-  and 868 in the fixation and quality-control references, which carry no
-  perturbation record. 475 fields received a drug and a virus together and so
-  are counted under both, which is why these counts sum to 8,170 rather than to
-  the 7,695 fields of view. The "organelle_box_v2" store is the cell-line
-  reference: 23 GFP-tagged lines imaged live and after methanol and
-  paraformaldehyde fixation, 773 fields of view.
+  Two microscopes contribute:
 
-  Every store carries machine-readable curation metadata in
-  tables/obs/obs.parquet: one row per field of view giving the marker, the
-  condition, the perturbation with its NCBI Taxonomy or PubChem identifier, the
-  microscope and its time increment, the voxel size, the cell line with its
-  Cellosaurus identifier, and the provenance of each annotated value. The stores
-  are read with iohub (https://github.com/Biohub/iohub) or with any
-  OME-NGFF reader; HTTP range requests let a client stream single slices without
-  downloading a store.
+  - The Mantis correlative label-free and light-sheet fluorescence microscope (v1 and v2): 29 acquisitions, 1,263 fields of view, 220 TB. It follows single cells every 30 minutes through infection.
+  - An Andor Dragonfly spinning-disk confocal with brightfield: 29 acquisitions, 6,432 fields of view, 47 TB. It screens the whole cell-line panel every 6 hours.
 
-  DynaCLR single-cell embeddings for 43 of the acquisitions are published
-  alongside the images under v1/embeddings/E0_DynaCLR_embedding/ as 85 Parquet
-  tables (about 21.5 GB), one per acquisition or per acquisition and channel.
-  The DynaCLR model checkpoint that generated these embeddings is in
-  v1/model_checkpoints/, and the 494,880-point embedding drawn in the
-  Infectomics Atlas is website/embeddings/atlas_viz_timepoints.parquet.
+  Each field of view pairs these channels:
+
+  - A 3D phase volume, reconstructed from the brightfield z-stack with waveorder.
+  - The well's GFP-tagged organelle marker.
+  - An mCherry protease sensor of infection, where one is present.
+  - Cytoland virtual-stain predictions of the nucleus and the cell membrane.
+
+  Cells were imaged under Dengue virus, Zika virus and herpes simplex virus 1 infection, and under the antiviral MK-0608, bafilomycin A1, oligomycin A and DMSO vehicle. Fields of view per perturbation:
+
+  - Zika virus: 1,546
+  - Dengue virus: 1,577
+  - Herpes simplex virus 1: 896
+  - Uninfected: 2,292
+  - DMSO vehicle: 523
+  - MK-0608: 396
+  - Bafilomycin A1: 36
+  - Oligomycin A: 36
+  - No perturbation record (fixation and quality-control references): 868
+
+  475 fields received a drug and a virus together and are counted under both, which is why these counts sum to 8,170 rather than to the 7,695 fields of view. The "organelle_box_v2" store is the cell-line reference: 23 GFP-tagged lines imaged live and after methanol and paraformaldehyde fixation, 773 fields of view.
+
+  <br/>
+  <br/>
+
+  The stores are read with [iohub](https://github.com/Biohub/iohub) or with any OME-NGFF reader. HTTP range requests let a client stream single slices without downloading a store.
 Documentation: https://biohub.github.io/infectomics-atlas/
 Contact: shalin.mehta@biohub.org
 ManagedBy: "[Biohub](https://www.biohub.org/)"

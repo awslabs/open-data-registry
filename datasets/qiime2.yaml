@@ -1,9 +1,9 @@
-Name: QIIME 2 Tutorial Data
-Description: QIIME 2 (pronounced “chime two”) is a microbiome multi-omics bioinformatics and data science platform that is trusted, free, open source, extensible, and community developed and supported.
-Documentation: https://use.qiime2.org
-Contact: https://forum.qiime2.org
+Name: Public microbiome data for teaching, learning, and evaluating QIIME 2, MOSHPIT, and other rachis-based tools
+Description: "[QIIME 2](https://qiime2.org) (pronounced “chime two”) and [MOSHPIT](https://moshpit.qiime2.org) are microbiome data science tools built on the [rachis](https://rachis.org) platform for reproducible and accessible data science."
+Documentation: https://library.rachis.org/stacks
+Contact: https://www.caplab.dev
 ManagedBy: Caporaso Lab
-UpdateFrequency: Twice per year
+UpdateFrequency: As needed
 Tags:
   - aws-pds
   - bioinformatics
@@ -18,23 +18,40 @@ Tags:
   - life sciences
 License: BSD 3-Clause License
 Resources:
-  - Description: Source for rendered documentation and tutorial datasets for the QIIME 2 project.
+  - Description: Source for tutorial, workshop, and benchmarking datasets for QIIME 2, MOSHPIT, and other rachis-based tools.
     ARN: arn:aws:s3:::qiime2-data
     Region: us-west-2
     Type: S3 Bucket
+  - Description: Notifications for new objects in the qiime2-data bucket
+    ARN: arn:aws:sns:us-west-2:321616073162:qiime2-data-object_created
+    Region: us-west-2
+    Type: SNS Topic
 DataAtWork:
   Tutorials:
-    - Title: Using QIIME 2
-      URL: https://use.qiime2.org/
+    - Title: Get To Know A Dataset - qiime2
+      URL: https://github.com/qiime2/cancer-intervention-tutorial/blob/main/get-to-know-a-dataset-qiime2.ipynb
+      NotebookURL: https://github.com/qiime2/cancer-intervention-tutorial/blob/main/get-to-know-a-dataset-qiime2.ipynb
       AuthorName: Caporaso Lab
-      AuthorURL: https://github.com/caporaso-lab/using-qiime2/graphs/contributors
-    - Title: Developing with QIIME 2
-      URL: https://develop.qiime2.org/
-      AuthorName: Caporaso and Bolyen
-      AuthorURL: https://github.com/caporaso-lab/developing-with-qiime2/graphs/contributors
-    - Title: QIIME 2 User Documentation (currently being replaced by *Using QIIME 2*)
+      AuthorURL: https://www.caplab.dev
+    - Title: Cancer Intervention Tutorial
+      URL: https://docs.qiime2.org/en/stable/tutorials/cancer-intervention/
+      AuthorName: QIIME 2 Development Team
+      AuthorURL: https://github.com/qiime2/cancer-intervention-tutorial/graphs/contributors
+    - Title: Microbiome Marker Gene Analysis with QIIME 2
       URL: https://docs.qiime2.org/
-      AuthorName: The QIIME 2 Development Team
-      AuthorURL: https://github.com/qiime2/docs/graphs/contributors
+      AuthorName: QIIME 2 Development Team
+      AuthorURL: https://github.com/qiime2/docs.qiime2.org/graphs/contributors
+    - Title: Whole metagenome analysis with MOSHPIT
+      URL: https://moshpit.qiime2.org/
+      AuthorName: MOSHPIT Development Team
+      AuthorURL: https://github.com/bokulich-lab/moshpit-docs/graphs/contributors
+    - Title: Developing with rachis
+      URL: https://develop.rachis.org/
+      AuthorName: Caporaso Lab
+      AuthorURL: https://www.caplab.dev
+    - Title: Using rachis
+      URL: https://use.rachis.org/
+      AuthorName: Caporaso Lab
+      AuthorURL: https://www.caplab.dev
   Tools & Applications:
   Publications:
