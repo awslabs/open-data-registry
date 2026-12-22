@@ -20,14 +20,13 @@ Tags:
   - zarr
   - parquet
 License: Original license kept per dataset and listed in the catalog's `license` column. Most datasets are CC0 1.0, CC BY 4.0 or under NCBI GEO and EMBL-EBI terms; about 6% are CC BY-NC or CC BY-NC-SA. The Python client can filter to datasets cleared for commercial use.
-Citation: TODO (preprint)
 Resources:
   - Description: SpatialData Zarr stores (OME-Zarr images, Zarr tables, Parquet points and shapes), one store per dataset, and the dataset catalog in Parquet.
-    ARN: arn:aws:s3:::TODO-bucket-name
+    ARN: arn:aws:s3:::spatialdata-db-eu-central-1
     Region: eu-central-1
     Type: S3 Bucket
   - Description: Notifications for new objects
-    ARN: arn:aws:sns:eu-central-1:TODO-account-id:TODO-topic
+    ARN: arn:aws:sns:eu-central-1:675536972242:spatialdata-db-eu-central-1-object_created
     Region: eu-central-1
     Type: SNS Topic
 DataAtWork:
