@@ -20,14 +20,14 @@ Description: |
 
   #### Roman_Image_Release_12-7-26
 
-  NASA has released seven images from the agency's Nancy Grace Roman Space Telescope that showcase the power of rapidly surveying the universe in high resolution and prove new technologies that will ultimately be used to directly image planets outside our solar system. These images, the largest of which contains 10 gigapixels, preview Roman's planned surveys. Each will be a gold mine, which researchers will draw on to explore the universe near and far, finding clues about dark energy, dark matter, planets beyond our solar system, and much more along the way.
+  NASA has released images from the agency's Nancy Grace Roman Space Telescope that showcase the power of rapidly surveying the universe in high resolution and prove new technologies that will ultimately be used to directly image planets outside our solar system. These images, the largest of which contains 10 gigapixels, preview Roman's planned surveys. Each will be a gold mine, which researchers will draw on to explore the universe near and far, finding clues about dark energy, dark matter, planets beyond our solar system, and much more along the way.
 
   Explore the images at: https://science.nasa.gov/mission/roman-space-telescope/first-images/
   <br>
 
-Documentation: 'NASA Roman mission page: https://science.nasa.gov/mission/roman-space-telescope/'
-ManagedBy: NASA
-Contact: GSFC-DL-Center-Social-Team@mail.nasa.gov
+Documentation: '[NASA Roman mission page](https://science.nasa.gov/mission/roman-space-telescope/)'
+ManagedBy: '[NASA](https://www.nasa.gov/)'
+Contact: '[GSFC-DL-Center-Social-Team@mail.nasa.gov](mailto:GSFC-DL-Center-Social-Team@mail.nasa.gov)'
 UpdateFrequency: Varies by dataset
 Tags:
 - aws-pds
@@ -35,7 +35,17 @@ Tags:
 
 License: 'NASA data are not copyrighted and are free to use without restriction. See the NASA data usage guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/'
 Resources:
-- Description: "NASA has released seven images from the agency's Nancy Grace Roman Space Telescope that showcase the power of rapidly surveying the universe in high resolution and prove new technologies that will ultimately be used to directly image planets outside our solar system."
+- Description: "NASA has released images from the agency's Nancy Grace Roman Space Telescope that showcase the power of rapidly surveying the universe in high resolution and prove new technologies that will ultimately be used to directly image planets outside our solar system."
   ARN: arn:aws:s3:::nasa-roman/Roman_Image_Release_12-7-26/
   Region: us-east-1
   Type: S3 Bucket
+- Description: Notifications for new object additions to the NASA Roman S3 open data bucket (nasa-roman)
+  ARN: arn:aws:sns:us-east-1:614929158106:nasa-roman-object_created
+  Region: us-east-1
+  Type: SNS Topic
+- Description: Browse the Roman First Images
+  ARN: arn:aws:s3:::nasa-roman
+  Region: us-east-1
+  Type: S3 Bucket
+  Explore:
+  - '[Browse the Roman First Images](https://nasa-roman.s3.us-east-1.amazonaws.com/index.html#Roman_Image_Release_12-7-26/)'
