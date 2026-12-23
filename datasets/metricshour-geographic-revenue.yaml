@@ -1,5 +1,5 @@
 Name: MetricsHour Geographic Revenue by Country
-Description: Company revenue by country for 421 US-listed companies, parsed from SEC Form 10-K (395 companies), Form 20-F (23 companies) and Form 40-F (3 companies) filings. 10,106 rows across FY2023-FY2026, with country shares, fiscal year, accession numbers and source filing references.
+Description: Company revenue by country for 421 US-listed companies, parsed from SEC Form 10-K (395 companies), Form 20-F (23 companies) and Form 40-F (3 companies) filings. 10,148 rows across FY2023-FY2026, with country shares, year-on-year share change in percentage points (yoy_pp, corrected 23 December 2026), fiscal year, accession numbers and source filing references. Last updated 2026-12-23.
 Documentation: https://metricshour.com/research/datasets/geo-revenue/
 Contact: data@metricshour.com
 ManagedBy: MetricsHour
@@ -9,10 +9,10 @@ Tags:
   - financial markets
   - market data
   - csv
-License: MIT, see https://metricshour.com/terms/
-Citation: MetricsHour Geographic Revenue by Country. Zenodo. https://doi.org/10.5281/zenodo.25126033
+License: MIT. Source: SEC EDGAR.
+Citation: MetricsHour Geographic Revenue by Country. Zenodo. https://doi.org/10.5281/zenodo.24744818
 Resources:
-  - Description: SEC EDGAR geographic revenue breakdowns for 421 companies, 10,106 rows, revenue lines by country (CSV) and company directory (CSV)
+  - Description: SEC EDGAR geographic revenue breakdowns for 421 companies, 10,148 rows (5,082 revenue, 2,881 segment, 2,185 long-lived assets), revenue lines by country (CSV) and company directory (CSV), last updated 2026-12-23
     ARN: arn:aws:s3:::metricshour-open-data
     Region: us-east-1
     Type: S3 Bucket
