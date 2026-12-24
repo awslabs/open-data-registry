@@ -1,8 +1,8 @@
 Name: Cybergenic Open Cancer Genomics Datasets
 Description: |
-  The Cybergenic Open Cancer Genomics Datasets provide zero-parameter, reproducible reference tables linking primary human tumour genomics with preclinical cancer models across 2D cell lines, 3D organoids, and patient-derived xenografts (PDXs).
-  The core collection spans 656 actionable oncology genes across 27 biological layers, 3,094 open preclinical models (DepMap Public 24Q4, Open NCI HCMI 3D organoids, CHOP/PPTC Pediatric PDXs, Mayo Clinic GBM PDXs, and MD Anderson Prostate PDXs), 151 TCGA alteration scarcity loci, 12-modality biological readiness scores, 249 audited gene pairs, and 52 preregistered aggregate human clinical translation contrasts covering 28,117 patients.
-  Companion tables provide burden-aware tumour co-alteration scans in Apache Parquet and cell-line genotype QC benchmarks, all published with immutable SHA-256 checksums and zero patient-level data.
+  The open layer of Cybergenic's cancer-genomics data: reproducible, aggregate reference tables linking primary human tumour genomics with cancer models, published with immutable SHA-256 checksums and zero patient-level data.
+  It contains two open collections. A human clinical-translation benchmark of 52 preregistered, non-ranking aggregate contrasts covering 28,117 patients (overall survival, metastasis tropism, and drug-specific real-world boundaries; CC BY 4.0). A burden-aware tumour co-alteration scan of gene-pair statistics in Apache Parquet (CC BY-NC 4.0). The 2026 technical preprints accompany them.
+  This open dataset is the public proof layer: method and aggregate results with no actionable target, drug, or model named. Cybergenic's engine outputs (corrected drug-target lists, the model-fidelity frontier and atlas, model-selection, proteome, and screen-confounder tables) are licensed intellectual property of O-mega Enterprise, Inc. and are evaluated or licensed at https://cybergenic.im/licensing, not distributed here.
 Documentation: https://cybergenic.im/data/aws-open-data
 Contact: hello@cybergenic.im
 ManagedBy: "[Cybergenic (O-mega Enterprise, Inc.)](https://cybergenic.im)"
@@ -12,60 +12,43 @@ Tags:
   - bioinformatics
   - biology
   - cancer
-  - cell biology
   - csv
-  - drug discovery
   - genomic
   - json
   - life sciences
   - medicine
   - parquet
 License: |
-  CC BY 4.0 for the Preclinical Model Fidelity Atlas, 3,094-Model Modality Readiness Index, and 28,117-patient Human Clinical Translation summary benchmarks (DataCite DOI 10.57967/hf/12552); CC BY-NC 4.0 for summary co-alteration scan and cell-line QC tables derived from MSK-IMPACT / MSK-CHORD / DepMap. Full per-prefix terms: https://cybergenic.im/data/aws-open-data#licensing
-Citation: "Cybergenic (O-mega Enterprise, Inc.) (2026). Cybergenic Open Cancer Genomics Datasets. DataCite DOI: https://doi.org/10.57967/hf/12552"
+  CC BY 4.0 for the 28,117-patient Human Clinical Translation aggregate benchmark; CC BY-NC 4.0 for the burden-aware co-alteration scan gene-pair tables (derived from MSK-IMPACT / MSK-CHORD / DepMap). Per-prefix terms: https://cybergenic.im/data/aws-open-data#licensing
+Citation: "Cybergenic (O-mega Enterprise, Inc.) (2026). Cybergenic Open Cancer Genomics Datasets (open layer). Preprint DOI: https://doi.org/10.5281/zenodo.25427527"
 RegistryEntryAdded: '2026-12-18'
-RegistryEntryLastModified: '2026-12-18'
+RegistryEntryLastModified: '2026-12-24'
 Resources:
-  - Description: Cybergenic Open Cancer Genomics Datasets in CSV, JSON, and Apache Parquet formats, including SHA-256 checksums, manifest metadata, and data dictionary.
+  - Description: Open-layer tables (human clinical-translation aggregate contrasts and the burden-aware co-alteration gene-pair scan) in CSV, JSON, and Apache Parquet, with SHA-256 checksums, manifest metadata, and a data dictionary.
     ARN: arn:aws:s3:::cybergenic-open-cancer-genomics
     Region: us-east-1
     Type: S3 Bucket
     Explore:
       - '[Documentation & Data Dictionary](https://cybergenic.im/data/aws-open-data)'
-      - '[Interactive Preclinical Fidelity Atlas](https://cybergenic.im/fidelity-atlas)'
-  - Description: Amazon SNS topic for new object notifications on the Cybergenic Open Cancer Genomics Datasets S3 bucket.
+  - Description: Amazon SNS topic for new object notifications on the Cybergenic Open Cancer Genomics bucket.
     ARN: arn:aws:sns:us-east-1:879275151272:cybergenic-open-cancer-genomics-object_created
     Region: us-east-1
     Type: SNS Topic
 DataAtWork:
   Tutorials:
-    - Title: "Get To Know A Dataset: Cybergenic Open Cancer Genomics Datasets"
-      URL: https://github.com/founden-bot/cybergenic-open-data-examples/blob/main/cybergenic-open-cancer-genomics/get-to-know-a-dataset.ipynb
-      NotebookURL: https://raw.githubusercontent.com/founden-bot/cybergenic-open-data-examples/main/cybergenic-open-cancer-genomics/get-to-know-a-dataset.ipynb
+    - Title: "Quickstart: the open Cybergenic cancer-genomics endpoints"
+      URL: https://github.com/founden-bot/cybergenic-open-data-examples/blob/main/cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py
       AuthorName: Cybergenic
       AuthorURL: https://cybergenic.im
       Services:
         - Amazon S3
         - Amazon Athena
-  Tools & Applications:
-    - Title: Cybergenic Preclinical Fidelity Atlas Interactive Explorer
-      URL: https://cybergenic.im/fidelity-atlas
-      AuthorName: Cybergenic
-      AuthorURL: https://cybergenic.im
-    - Title: Cybergenic Preclinical Fidelity Atlas Hugging Face Space
-      URL: https://huggingface.co/spaces/cybergenic/preclinical-fidelity-atlas-explorer
-      AuthorName: Cybergenic
-      AuthorURL: https://cybergenic.im
-    - Title: Cybergenic Open Cancer Genomics MCP Server
-      URL: https://cybergenic.im/connect
-      AuthorName: Cybergenic
-      AuthorURL: https://cybergenic.im
   Publications:
-    - Title: "Cybergenic 656-Gene Preclinical Model Fidelity Atlas & 3,094-Model Open Modality Readiness Index (DataCite DOI 10.57967/hf/12552)"
-      URL: https://doi.org/10.57967/hf/12552
+    - Title: "Preclinical Fidelity Failure Modes Across 17,916 Human Genes (2026 technical preprint)"
+      URL: https://doi.org/10.5281/zenodo.25427527
       AuthorName: Cybergenic (O-mega Enterprise, Inc.)
       AuthorURL: https://cybergenic.im
-    - Title: "Complete-Loss Tumour Suppressor Zygosity & Human Clinical Translation Preprint (28,117 Patients)"
-      URL: https://huggingface.co/datasets/cybergenic/preclinical-model-fidelity-atlas/blob/main/clinical-translation-2026-12/cybergenic-2026-complete-loss-zygosity-clinical-translation.pdf
+    - Title: "From 2D Cell-Line Confounders to Prospective Human Clinical Trial Response (2026 preprint)"
+      URL: https://doi.org/10.5281/zenodo.25499179
       AuthorName: Cybergenic (O-mega Enterprise, Inc.)
       AuthorURL: https://cybergenic.im
