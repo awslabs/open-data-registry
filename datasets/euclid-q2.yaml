@@ -1,0 +1,45 @@
+Name: 'Euclid Quick Release 2 (Q2)'
+Description: 'Euclid launched in July 2023 as a European Space Agency (ESA) mission with involvement by NASA. The primary science goals of Euclid are to better understand the composition and evolution of the dark Universe. The Euclid mission is providing space-based imaging and spectroscopy as well as supporting ground-based imaging to achieve these primary goals and support transformational work in many areas of astrophysics. Euclid Quick Release 2 (Q2), released in June 2026, contains VIS images and stellar photometry and astrometry catalogs from the Euclid Galactic Bulge Survey. Q2 focuses on a specialized observing program rather than the Wide and Deep Surveys covered by Data Release 1 (DR1).'
+Documentation: https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_q2.html
+Contact: https://irsa.ipac.caltech.edu/docs/help_desk.html
+ManagedBy: "NASA/IPAC Infrared Science Archive ([IRSA](https://irsa.ipac.caltech.edu)) at Caltech"
+UpdateFrequency: The data may be presented in new ways as the products become available.
+Tags:
+  - astronomy
+  - imaging
+  - object detection
+  - satellite imagery
+  - survey
+License: https://irsa.ipac.caltech.edu/data_use_terms.html
+Citation: "If you use Euclid Q2, please follow the citation instructions provided at [https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_q2.html](https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_q2.html) and [https://irsa.ipac.caltech.edu/ack.html](https://irsa.ipac.caltech.edu/ack.html)."
+Resources:
+  - Description: 'VIS Images: Science images, flag maps, noise maps, background images, and weight maps. FITS format.'
+    ARN: arn:aws:s3:::nasa-irsa-euclid-q2/q2/data
+    Region: us-east-1
+    Type: S3 Bucket
+    RequesterPays: False
+    AccountRequired: False
+  - Description: 'Calibration Catalogues: Photometry and astrometry catalogues of all stars in this field. Intended for calibration. Not suitable for statistical analyses.'
+    ARN: arn:aws:s3:::nasa-irsa-euclid-q2/q2/calibration_catalogues
+    Region: us-east-1
+    Type: S3 Bucket
+    RequesterPays: False
+    AccountRequired: False
+  - Description: 'PSF: PSF model generated with PSFEx, and supporting documentation.'
+    ARN: arn:aws:s3:::nasa-irsa-euclid-q2/q2/PSFEx_model
+    Region: us-east-1
+    Type: S3 Bucket
+    RequesterPays: False
+    AccountRequired: False
+  - Description: 'EuclidExtractor: EuclidExtractor tool and Jupyter Notebook.'
+    ARN: arn:aws:s3:::nasa-irsa-euclid-q2/q2/EuclidExtractor
+    Region: us-east-1
+    Type: S3 Bucket
+    RequesterPays: False
+    AccountRequired: False
+DataAtWork:
+  Tutorials:
+    - Title: IRSA Tutorial Notebooks
+      URL: https://irsa.ipac.caltech.edu/docs/notebooks/
+      AuthorName: Caltech/IPAC-IRSA
+      AuthorURL: https://irsa.ipac.caltech.edu
