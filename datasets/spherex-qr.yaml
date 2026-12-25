@@ -1,9 +1,9 @@
 Name: 'SPHEREx Quick Release (QR): An All-Sky Spectral Survey'
-Description: 'The Spectro-Photometer for the History of the Universe, Epoch of Reionization, and Ices Explorer (SPHEREx) is a NASA Astrophysics Medium-class Explorer (MIDEX) mission launched in March 2025. During its planned two-year mission, SPHEREx will perform the first ever all-sky spectral survey in the optical to near-infrared (0.75-5 microns). SPHEREx data will be used to probe inflation and the early universe, trace the history of galactic light production, and investigate the origin of planetary systems and biogenic ices, in addition to contributing to many other astrophysics research topics. IRSA began releasing SPHEREx QR2 data on a weekly basis in October 2025. QR2 features substantially improved calibrations and supersedes QR1.'
+Description: 'The Spectro-Photometer for the History of the Universe, Epoch of Reionization, and Ices Explorer (SPHEREx) is a NASA Astrophysics Medium-class Explorer (MIDEX) mission launched in March 2025. During its nominal 25-month science mission, SPHEREx is performing the first ever all-sky spectral survey in the optical to near-infrared (0.75-5 microns). SPHEREx data will be used to probe inflation and the early universe, trace the history of galactic light production, and investigate the origin of planetary systems and biogenic ices, in addition to contributing to many other astrophysics research topics. IRSA began releasing SPHEREx QR1 data on a weekly basis in July 2025, and QR2 data, which superseded QR1 and featured substantially improved calibrations, on a weekly basis in October 2025. QR2 has been superseded by QR3 and DR1.'
 Documentation: https://irsa.ipac.caltech.edu/Missions/spherex.html
 Contact: https://irsa.ipac.caltech.edu/docs/help_desk.html
 ManagedBy: "NASA/IPAC Infrared Science Archive ([IRSA](https://irsa.ipac.caltech.edu)) at Caltech"
-UpdateFrequency: SPHEREx QR is updated weekly. The data may also be presented in new ways as the products become available.
+UpdateFrequency: SPHEREx QR1 and QR2 have been finalized and will not be updated.
 Tags:
   - aws-pds
   - astronomy
@@ -12,7 +12,7 @@ Tags:
   - satellite imagery
   - survey
 License: https://irsa.ipac.caltech.edu/data_use_terms.html
-Citation: 'If you use SPHEREx data from the IRSA archive, please cite the appropriate Digital Object Identifier: [10.26131/IRSA629](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA629) for QR1 or [10.26131/IRSA652](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA652) for QR2, include the following acknowledgement: "This publication makes use of data products from the Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer (SPHEREx), which is a joint project of the Jet Propulsion Laboratory and the California Institute of Technology, and is funded by the National Aeronautics and Space Administration.", and follow the [IRSA acknowledgement guidelines](https://irsa.ipac.caltech.edu/ack.html).'
+Citation: 'If you use the SPHEREx QR2 Spectral Images, please cite the Digital Object Identifier (DOI) [10.26131/IRSA652](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA652). If you use the SPHEREx QR1 Spectral Images, please cite the DOI [10.26131/IRSA629](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA629). Also include the following acknowledgement: "This publication makes use of data products from the Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer (SPHEREx), which is a joint project of the Jet Propulsion Laboratory and the California Institute of Technology, and is funded by the National Aeronautics and Space Administration.", and follow the [IRSA acknowledgement guidelines](https://irsa.ipac.caltech.edu/ack.html).'
 Resources:
   - Description: 'QR2 Spectral Images: Calibrated Spectral Images plus per-pixel status and processing flags, variance map, zodiacal model, exposure-averaged PSF, and wavelength WCS. Multi-extension FITS format.'
     ARN: arn:aws:s3:::nasa-irsa-spherex/qr2/level2
@@ -88,7 +88,7 @@ Resources:
     AccountRequired: False
 DataAtWork:
   Tutorials:
-    - Title: Notebook Tutorials
-      URL: https://irsa.ipac.caltech.edu/docs/notebooks/#accessing-spherex-data
+    - Title: IRSA Tutorial Notebooks
+      URL: https://irsa.ipac.caltech.edu/docs/notebooks/
       AuthorName: Caltech/IPAC-IRSA
       AuthorURL: https://irsa.ipac.caltech.edu
