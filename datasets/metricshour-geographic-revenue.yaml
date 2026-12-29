@@ -1,5 +1,5 @@
 Name: MetricsHour Geographic Revenue by Country
-Description: Company revenue by country for 583 tickers (581 distinct CIKs), parsed from SEC Form 10-K (546 tickers), Form 20-F (31 tickers) and Form 40-F (6 tickers) filings. 29,473 rows across FY2016-FY2026, with country shares, year-on-year share change in percentage points (yoy_pp), fiscal year, accession numbers and source filing references. Last updated 2026-12-28.
+Description: Company revenue by country for 583 tickers (581 distinct CIKs), parsed from SEC Form 10-K (546 tickers), Form 20-F (31 tickers) and Form 40-F (6 tickers) filings. 29,473 rows across FY2016-FY2026, with country shares, year-on-year share change in percentage points (yoy_pp), fiscal year, accession numbers and source filing references. Last updated 2026-12-29. Segment amount repair and provenance columns: 353 native segment amounts repaired with period-end FX and explicit currency for ASML, CP, FUTU, GSK, HMC, RY, SAP, SNY, SONY and TSM. Counts unchanged at 583 tickers (581 distinct CIKs) and 29,473 rows (20,062 geographic revenue rows, 6,312 segment rows, 3,099 long-lived asset rows; 546 Form 10-K filers, 31 Form 20-F filers, 6 Form 40-F filers at latest published year), fiscal years 2016 to 2026, median depth 10 years per ticker, 4,900 company-years. The lines file adds amount_currency, filing_currency, source, licence and dataset_updated_at columns, and the directory file adds total_revenue_currency, filing_currency, source and licence columns. Amounts are stated in USD (amount_currency USD on every row) with the filing currency kept on each row. Labels are as filed and residual buckets are kept as filed. Last updated 2026-12-29. MIT. Source: SEC EDGAR.
 Documentation: https://metricshour.com/research/datasets/geo-revenue/
 Contact: data@metricshour.com
 ManagedBy: MetricsHour
@@ -12,7 +12,7 @@ Tags:
 License: "MIT. Source: SEC EDGAR."
 Citation: MetricsHour Geographic Revenue by Country. Zenodo. https://doi.org/10.5281/zenodo.24744818
 Resources:
-  - Description: SEC EDGAR geographic revenue breakdowns for 583 tickers (581 distinct CIKs), 29,473 rows (20,062 revenue, 6,312 segment, 3,099 long-lived assets), revenue lines by country (CSV) and company directory (CSV), last updated 2026-12-28
+  - Description: SEC EDGAR geographic revenue breakdowns for 583 tickers (581 distinct CIKs), 29,473 rows (20,062 revenue, 6,312 segment, 3,099 long-lived assets), revenue lines by country (CSV) and company directory (CSV), last updated 2026-12-29
     ARN: arn:aws:s3:::metricshour-open-data
     Region: us-east-1
     Type: S3 Bucket
