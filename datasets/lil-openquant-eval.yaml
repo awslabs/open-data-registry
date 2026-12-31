@@ -1,0 +1,61 @@
+Name: Local Inference Lab Open Quantization Calibration, On-Policy Distillation, and Zero-Floor Evaluation Corpus
+Description: |
+  Curated, zero-ShareAlike, 13-gram decontaminated open corpus for reproducible LLM quantization, Quantization-Aware
+  Distillation (QAD), On-Policy Distillation (OPD), lossless speculative decoding, and full-vocabulary KL-divergence
+  benchmarking. Includes disjoint tokenized training, calibration, validation, and draft splits, zstd Apache Parquet
+  rollout and calibration tables, top-K (K=128) and full-vocab teacher-logit shards with SHA-256 manifests, and sealed
+  equal-domain evaluation suites (Equal-11 2K/8K, OOD-15 2K, LongCtx-32K).
+Documentation: https://github.com/brandonmmusic-max/open-data-examples/tree/main/lil-openquant-eval
+Contact: brandon@local-inference-lab.ai
+ManagedBy: "[Local Inference Lab, Inc.](https://local-inference-lab.ai/)"
+UpdateFrequency: Quarterly and upon major open-weight frontier model releases.
+Tags:
+  - aws-pds
+  - machine learning
+  - deep learning
+  - natural language processing
+  - benchmark
+  - synthetic data
+  - analysis ready data
+  - open source software
+License: |
+  Apache License 2.0 (code, manifests, and tokenized/curated corpus derivatives) and Creative Commons Attribution
+  4.0 International (CC-BY-4.0) for text and rollout subsets, with zero ShareAlike, NonCommercial, or NoDerivatives
+  restrictions. Per-subset upstream attribution and SPDX provenance manifests are distributed under manifests/.
+Citation: |
+  Local Inference Lab, Inc. (2026). Local Inference Lab Open Quantization Calibration, On-Policy Distillation, and
+  Zero-Floor Evaluation Corpus (LIL-OpenQuant-Eval). Registry of Open Data on AWS.
+  https://registry.opendata.aws/lil-openquant-eval
+Resources:
+  - Description: |
+      DRAFT PLACEHOLDER (bucket name and region finalized after Step 4 account linking and Step 5 CloudFormation
+      deployment): Public Amazon S3 bucket containing zstd-compressed Apache Parquet rollout and calibration splits,
+      Safetensors tokenized QAD/OPD packs and teacher-logit shards, sealed equal-domain evaluation suites, 13-gram
+      uint64 decontamination indices, and JSON SHA-256 manifests.
+    ARN: arn:aws:s3:::lil-openquant-eval
+    Region: us-east-1
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: Get To Know A Dataset - Local Inference Lab Open Quantization Calibration, On-Policy Distillation, and Zero-Floor Evaluation Corpus
+      URL: https://github.com/brandonmmusic-max/open-data-examples/blob/main/lil-openquant-eval/get-to-know-a-dataset.ipynb
+      NotebookURL: https://github.com/brandonmmusic-max/open-data-examples/blob/main/lil-openquant-eval/get-to-know-a-dataset.ipynb
+      AuthorName: Local Inference Lab, Inc.
+      AuthorURL: https://local-inference-lab.ai/
+      Services:
+        - Amazon S3
+        - Amazon EC2
+        - Amazon SageMaker
+  Tools & Applications:
+    - Title: TrellisMX v2 Quantization, QAD/OPD, and Zero-Floor KLD Evaluation Toolkit
+      URL: https://github.com/brandonmmusic-max/TrellisMX-v2
+      AuthorName: Brandon M. Music
+      AuthorURL: https://local-inference-lab.ai/
+    - Title: Hyperflare Blackwell Model Recipes and Qualification Harness
+      URL: https://github.com/local-inference-lab/hyperflare-blackwell-recipes
+      AuthorName: Local Inference Lab, Inc.
+      AuthorURL: https://local-inference-lab.ai/
+    - Title: llm-inference-bench Throughput and Speculative Acceptance Benchmark Suite
+      URL: https://github.com/local-inference-lab/llm-inference-bench
+      AuthorName: Local Inference Lab, Inc.
+      AuthorURL: https://local-inference-lab.ai/
