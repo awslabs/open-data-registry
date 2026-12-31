@@ -1,0 +1,54 @@
+Name: Cybergenic Open Cancer Genomics Datasets
+Description: |
+  The open layer of Cybergenic's cancer-genomics data: reproducible, aggregate reference tables linking primary human tumour genomics with cancer models, published with immutable SHA-256 checksums and zero patient-level data.
+  It contains two open collections. A human clinical-translation benchmark of 52 preregistered, non-ranking aggregate contrasts covering 28,117 patients (overall survival, metastasis tropism, and drug-specific real-world boundaries; CC BY 4.0). A burden-aware tumour co-alteration scan of gene-pair statistics in Apache Parquet (CC BY-NC 4.0). The 2026 technical preprints accompany them.
+  This open dataset is the public proof layer: method and aggregate results with no actionable target, drug, or model named. Cybergenic's engine outputs (corrected drug-target lists, the model-fidelity frontier and atlas, model-selection, proteome, and screen-confounder tables) are licensed intellectual property of O-mega Enterprise, Inc. and are evaluated or licensed at https://cybergenic.im/licensing, not distributed here.
+Documentation: https://cybergenic.im/data/aws-open-data
+Contact: hello@cybergenic.im
+ManagedBy: "[Cybergenic (O-mega Enterprise, Inc.)](https://cybergenic.im)"
+UpdateFrequency: Quarterly snapshots with immutable SHA-256 checksums
+Tags:
+  - aws-pds
+  - bioinformatics
+  - biology
+  - cancer
+  - csv
+  - genomic
+  - json
+  - life sciences
+  - medicine
+  - parquet
+License: |
+  CC BY 4.0 for the 28,117-patient Human Clinical Translation aggregate benchmark; CC BY-NC 4.0 for the burden-aware co-alteration scan gene-pair tables (derived from MSK-IMPACT / MSK-CHORD / DepMap). Per-prefix terms: https://cybergenic.im/data/aws-open-data#licensing
+Citation: "Cybergenic (O-mega Enterprise, Inc.) (2026). Cybergenic Open Cancer Genomics Datasets (open layer). Preprint DOI: https://doi.org/10.5281/zenodo.25427527"
+RegistryEntryAdded: '2026-12-18'
+RegistryEntryLastModified: '2026-12-24'
+Resources:
+  - Description: Open-layer tables (human clinical-translation aggregate contrasts and the burden-aware co-alteration gene-pair scan) in CSV, JSON, and Apache Parquet, with SHA-256 checksums, manifest metadata, and a data dictionary.
+    ARN: arn:aws:s3:::cybergenic-open-cancer-genomics
+    Region: us-east-1
+    Type: S3 Bucket
+    Explore:
+      - '[Documentation & Data Dictionary](https://cybergenic.im/data/aws-open-data)'
+  - Description: Amazon SNS topic for new object notifications on the Cybergenic Open Cancer Genomics bucket.
+    ARN: arn:aws:sns:us-east-1:879275151272:cybergenic-open-cancer-genomics-object_created
+    Region: us-east-1
+    Type: SNS Topic
+DataAtWork:
+  Tutorials:
+    - Title: "Quickstart: the open Cybergenic cancer-genomics endpoints"
+      URL: https://github.com/founden-bot/cybergenic-open-data-examples/blob/main/cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py
+      AuthorName: Cybergenic
+      AuthorURL: https://cybergenic.im
+      Services:
+        - Amazon S3
+        - Amazon Athena
+  Publications:
+    - Title: "Preclinical Fidelity Failure Modes Across 17,916 Human Genes (2026 technical preprint)"
+      URL: https://doi.org/10.5281/zenodo.25427527
+      AuthorName: Cybergenic (O-mega Enterprise, Inc.)
+      AuthorURL: https://cybergenic.im
+    - Title: "From 2D Cell-Line Confounders to Prospective Human Clinical Trial Response (2026 preprint)"
+      URL: https://doi.org/10.5281/zenodo.25499179
+      AuthorName: Cybergenic (O-mega Enterprise, Inc.)
+      AuthorURL: https://cybergenic.im
