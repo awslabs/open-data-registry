@@ -1,0 +1,84 @@
+Name: EPA Global Modeling
+Description: >-
+  This dataset includes  large-scale (hemispheric and/or global) 
+  photochemical modeling, which is used by state, local and tribal 
+  air agencies for local modeling efforts relevant to regulatory requirements, 
+  such as State Implementation Plan development for the 
+  National Ambient Air Quality Standards. The bucket also provides several 
+  forms of post-processed air quality modeling to support the INFLUX website.
+Documentation: >-
+  Community Multiscale Air Quality Model: epa.gov/cmaq
+  CMAQ hemispheric domain modeling (H-CMAQ): https://www.epa.gov/cmaq/hemispheric-scale-applications
+  CMAQ v6 documentation: https://www.epa.gov/system/files/documents/2026-10/cmaq-6.0-tsd.pdf
+  Details about these specific simulations are available on the EPA's INFLUX website.
+Contact: baublitz.colleen@epa.gov
+ManagedBy: >-
+  U.S. Environmental Protection Agency (https://www.epa.gov)
+UpdateFrequency: As needed
+Collabs:
+  ASDI:
+    Tags:
+      - climate
+Tags:
+  - aws-pds
+  - air quality
+  - regulatory
+  - environmental
+License: >-
+  These datasets are products of the U.S. Government and are intended for public
+  access and use. Unless otherwise specified, all data produced by the U.S EPA is, by
+  default, in the public domain and are not subject to domestic copyright protection
+  under 17 U.S.C. § 105. More details on the U.S. Public Domain license are available
+  here: http://www.usa.gov/publicdomain/label/1.0/
+Citation: >-
+  Hemispheric modeling results were accessed on DATE from
+  https://registry.opendata.aws/epa-global-modeling. US EPA, 2027, "Hemispheric 
+  Community Multiscale Air Quality Modeling for the EPA's INFLUX website"
+Resources:
+  - Description: |
+      The data are organized into an annual folder (`2022`) with the following directory structure:
+
+      ```
+      2022/
+      ├── base 
+      │   └── 396 NetCDF files
+      │       ├── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_BASE_volcano_nh3ocean_20211201.nc
+      │       ├── ...
+      │       └── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_BASE_volcano_nh3ocean_20221231.nc
+      │
+      ├── zant 
+      │   └── 396 NetCDF files
+      │       ├── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZANT_volcano_nh3ocean_20211201.nc
+      │       ├── ...
+      │       └── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZANT_volcano_nh3ocean_20221231.nc
+      │
+      ├── zrow 
+      │   └── 396 NetCDF files
+      │       ├── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZROW_volcano_nh3ocean_20211201.nc
+      │       ├── ...
+      │       └── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZROW_volcano_nh3ocean_20221231.nc
+      │
+      └── zusa 
+          └── 396 NetCDF files
+              ├── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZUSA_volcano_nh3ocean_20211201.nc
+              ├── ...
+              └── CCTM_CONC_v6a1_intel23.2_2022hd_CB6R5M_108NHEMI_ZUSA_volcano_nh3ocean_20221231.nc      ```
+
+      #### Gridded model output files
+
+      For each simulation year, gridded daily 3-D model outputs are provided for
+      four simulations: base, zero anthropogenic emissions (ZANT), 
+      zero anthropogenic emissions in all countries except the U.S.A. (ZROW), and 
+      zero anthropogenic emissions in the U.S.A. (ZUSA). 
+      Each simulation includes 396 daily NetCDF files.
+      ```
+
+    ARN: arn:aws:s3:::epa-global-modeling
+    Region: us-east-1
+    Type: S3 Bucket
+    Explore:
+      - '[Browse Bucket](https://epa-global-modeling.s3.us-east-1.amazonaws.com/index.html)'
+  - Description: Notification for the epa-global-modeling bucket
+    ARN: arn:aws:sns:us-east-1:127085394039:epa-global-modeling-object_created
+    Region: us-east-1
+    Type: SNS Topic
